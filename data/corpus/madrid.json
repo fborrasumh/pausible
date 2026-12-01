@@ -1,8 +1,8 @@
 {
  "ccaa": "madrid",
- "generado": "2026-11-16 23:05",
- "n": 1578,
- "pendientes": 0,
+ "generado": "2026-12-01 22:45",
+ "n": 1580,
+ "pendientes": 379,
  "documentos": [
   {
    "id": "031c3f03",
@@ -31,6 +31,20 @@
    "contexto": "Modelos de Examen · Convocatoria Ordinaria · Convocatoria Extraordinaria ·  Alemán 2023-2024 coincidencias Lengua Extrajera: Alemán 2023-2024 Lengua Extranjera II: Alemán Martes 2023-2024 Alemán 2022-2023 coincidencias Alemán 2022-2023",
    "txt": "corpus/madrid/aleman/2022_ext_examen_0c00d8f2.txt",
    "chars": 22855
+  },
+  {
+   "id": "62688318",
+   "ccaa": "madrid",
+   "materia": "aleman",
+   "anio": 2022,
+   "conv": "modelo",
+   "tipo": "examen",
+   "url": "https://www.ucm.es/file/rhp-40000884-c1-aprobados-eje1-tgral?ver",
+   "pagina": "https://www.ucm.es/escala-administrativa-c1-res-28-02-2022",
+   "enlace": "Turno general",
+   "contexto": "Segundo ejercicio · Relación de opositores/aula · Primer ejercicio",
+   "txt": "corpus/madrid/sin_materia/2022_modelo_examen_62688318.txt",
+   "chars": 129725
   },
   {
    "id": "3a190014",
@@ -1293,20 +1307,6 @@
    "chars": 21638
   },
   {
-   "id": "d88e09c6",
-   "ccaa": "madrid",
-   "materia": "biologia",
-   "anio": 2026,
-   "conv": "ext",
-   "tipo": "orientaciones",
-   "url": "https://drive.google.com/file/d/1-e9l5ic2chhx1M1NI60ldsjXlWvVuqNo/view?usp=drive_link",
-   "pagina": "https://www.uc3m.es/ss/Satellite/evau/es/TextoMixta/1371318815066/",
-   "enlace": "Orientaciones al programa de Biología",
-   "contexto": "Materias comunes · Materias obligatorias de Modalidad · Materias de Modalidad",
-   "txt": "corpus/madrid/biologia/2026_nd_orientaciones_d88e09c6.txt",
-   "chars": 76230
-  },
-  {
    "id": "e8093b8c",
    "ccaa": "madrid",
    "materia": "biologia",
@@ -1326,13 +1326,27 @@
    "materia": "biologia",
    "anio": 2026,
    "conv": "modelo",
-   "tipo": "orientaciones",
+   "tipo": "examen",
    "url": "https://www.ucm.es/file/modelo-biologia-con-orientaciones-2026-27-def2",
    "pagina": "https://www.ucm.es/modelos-de-examen-y-criterios-generales-de-evaluacion-",
    "enlace": "BIOLOGÍA",
    "contexto": "Criterios de corrección 2026-2027 · PENDIENTES DE PUBLICACIÓN PAU 2027 · Modelos de examen PAU 2027",
    "txt": "corpus/madrid/biologia/2026_modelo_orientaciones_5755625f.txt",
    "chars": 98700
+  },
+  {
+   "id": "d88e09c6",
+   "ccaa": "madrid",
+   "materia": "biologia",
+   "anio": 2026,
+   "conv": "modelo",
+   "tipo": "orientaciones",
+   "url": "https://drive.google.com/file/d/1-e9l5ic2chhx1M1NI60ldsjXlWvVuqNo/view?usp=drive_link",
+   "pagina": "https://www.uc3m.es/ss/Satellite/evau/es/TextoMixta/1371318815066/",
+   "enlace": "Orientaciones al programa de Biología",
+   "contexto": "Materias comunes · Materias obligatorias de Modalidad · Materias de Modalidad",
+   "txt": "corpus/madrid/biologia/2026_nd_orientaciones_d88e09c6.txt",
+   "chars": 76230
   },
   {
    "id": "781f8c1b",
@@ -1508,7 +1522,7 @@
    "materia": "ciencias",
    "anio": 2025,
    "conv": "ord",
-   "tipo": "criterios",
+   "tipo": "examen",
    "url": "https://www.ucm.es/file/ciencias-generales-sin-criterios-2",
    "pagina": "https://www.ucm.es/ejercicios-de-la-pau-convocatoria-ordinaria",
    "enlace": "CIENCIAS GENERALES",
@@ -1529,20 +1543,6 @@
    "contexto": "Ejercicios de la PAU convocatoria ordinaria 2025 · EXÁMENES días 3 y 4 de junio · EXÁMENES día 5 de junio",
    "txt": "corpus/madrid/ciencias/2025_ord_examen_780cb864.txt",
    "chars": 21654
-  },
-  {
-   "id": "f6728d8e",
-   "ccaa": "madrid",
-   "materia": "ciencias",
-   "anio": 2026,
-   "conv": "ext",
-   "tipo": "examen",
-   "url": "https://uc3m.es/pruebasacceso/media/pruebasacceso/doc/archivo/doc_horario-pau_extraordinaria_2026/2026.01.23-acuerdo-aprobacion-horario-convocatoria-extraordinaria.pdf",
-   "pagina": "https://uc3m.es/pruebasacceso/calendario-horarios-pruebas",
-   "enlace": "Horario PAU 2026 Convocatoria Extraordinaria",
-   "contexto": "Calendario y horarios de las pruebas · Fechas de celebración de la PAU en 2026 · Fechas y horarios de la PAU 2026",
-   "txt": "corpus/madrid/sin_materia/2026_ext_examen_f6728d8e.txt",
-   "chars": 2949
   },
   {
    "id": "b8e6cca9",
@@ -1587,20 +1587,6 @@
    "chars": 16525
   },
   {
-   "id": "e5756a92",
-   "ccaa": "madrid",
-   "materia": "ciencias",
-   "anio": 2026,
-   "conv": "ext",
-   "tipo": "examen",
-   "url": "https://www.ucm.es/file/2026-01-23-acuerdo-aprobacion-horario-convocatoria-extraordinaria?ver",
-   "pagina": "https://www.ucm.es/pau-2026",
-   "enlace": "Horario PAU 2026 extraordinaria julio",
-   "contexto": "Convocatoria · Calendario convocatoria EXTRAORDINARIA · Horario PAU 2026 extraordinaria julio",
-   "txt": "corpus/madrid/sin_materia/2026_ext_examen_e5756a92.txt",
-   "chars": 3356
-  },
-  {
    "id": "e5c92ab8",
    "ccaa": "madrid",
    "materia": "ciencias",
@@ -1627,20 +1613,6 @@
    "contexto": "Modelos de exámenes · Materias comunes · Materias obligatorias de Modalidad",
    "txt": "corpus/madrid/ciencias/2026_modelo_examen_c7d26074.txt",
    "chars": 8793
-  },
-  {
-   "id": "9aaf9ce9",
-   "ccaa": "madrid",
-   "materia": "ciencias",
-   "anio": 2026,
-   "conv": "ord",
-   "tipo": "examen",
-   "url": "https://uc3m.es/pruebasacceso/media/pruebasacceso/doc/archivo/doc_horario-pau_ordinaria_2026/2026.01.23-acuerdo-aprobacion-horario-convocatoria-ordinaria.pdf",
-   "pagina": "https://uc3m.es/pruebasacceso/calendario-horarios-pruebas",
-   "enlace": "Horario PAU 2026 Convocatoria Ordinaria",
-   "contexto": "Calendario y horarios de las pruebas · Fechas de celebración de la PAU en 2026 · Fechas y horarios de la PAU 2026",
-   "txt": "corpus/madrid/sin_materia/2026_ord_examen_9aaf9ce9.txt",
-   "chars": 4284
   },
   {
    "id": "3bd28c4f",
@@ -2539,6 +2511,20 @@
    "chars": 7192
   },
   {
+   "id": "7cef8e4e",
+   "ccaa": "madrid",
+   "materia": "dibujoartistico",
+   "anio": 2025,
+   "conv": "ext",
+   "tipo": "examen",
+   "url": "https://www.ucm.es/file/bocm-con-fechas-pau-2026-1?ver",
+   "pagina": "https://www.ucm.es/pau-2026",
+   "enlace": "RESOLUCIÓN de 11 de diciembre de 2025, del Director General de Universidades, por la que se da publicidad al Acuerdo de la Comisión Coordinadora de la Prueba de",
+   "contexto": "PAU 2026 · Prueba de Acceso a la Universidad (PAU) · Acceso a Grado para titulados de bachillerato, técnicos superiores de FP o equivalentes.",
+   "txt": "corpus/madrid/dibujoartistico/2026_nd_examen_7cef8e4e.txt",
+   "chars": 3130
+  },
+  {
    "id": "1cfa2da5",
    "ccaa": "madrid",
    "materia": "dibujoartistico",
@@ -2649,20 +2635,6 @@
    "contexto": "Modelos de exámenes · Materias comunes · Materias obligatorias de Modalidad",
    "txt": "corpus/madrid/dibujoartistico/2026_modelo_examen_e3296591.txt",
    "chars": 9932
-  },
-  {
-   "id": "7cef8e4e",
-   "ccaa": "madrid",
-   "materia": "dibujoartistico",
-   "anio": 2026,
-   "conv": "modelo",
-   "tipo": "examen",
-   "url": "https://www.ucm.es/file/bocm-con-fechas-pau-2026-1?ver",
-   "pagina": "https://www.ucm.es/pau-2026",
-   "enlace": "RESOLUCIÓN de 11 de diciembre de 2025, del Director General de Universidades, por la que se da publicidad al Acuerdo de la Comisión Coordinadora de la Prueba de",
-   "contexto": "PAU 2026 · Prueba de Acceso a la Universidad (PAU) · Acceso a Grado para titulados de bachillerato, técnicos superiores de FP o equivalentes.",
-   "txt": "corpus/madrid/dibujoartistico/2026_nd_examen_7cef8e4e.txt",
-   "chars": 3130
   },
   {
    "id": "10e8e054",
@@ -3435,6 +3407,20 @@
    "chars": 36564
   },
   {
+   "id": "d6294ab7",
+   "ccaa": "madrid",
+   "materia": "diseno",
+   "anio": 2026,
+   "conv": "modelo",
+   "tipo": "criterios",
+   "url": "https://www.ucm.es/file/2-resolucion-parcial-docx-signed?ver",
+   "pagina": "https://www.ucm.es/convocatoria-profesores",
+   "enlace": "Resolución parcial de propuestas seleccionadas (6-3-2026).",
+   "contexto": "CERRADA · Convocatoria de Programas intensivos combinados con participación de la Universidad Complutense de Madrid en calidad de entidad socia curso 2025-2026 · Hasta el 26 de marzo de 2026",
+   "txt": "corpus/madrid/sin_materia/2026_nd_criterios_d6294ab7.txt",
+   "chars": 2023
+  },
+  {
    "id": "9b9db190",
    "ccaa": "madrid",
    "materia": "diseno",
@@ -3461,6 +3447,21 @@
    "contexto": "Materias comunes · Materias obligatorias de Modalidad · Materias de Modalidad",
    "txt": "corpus/madrid/diseno/2026_nd_examen_cba461ed.txt",
    "chars": 32340
+  },
+  {
+   "id": "43965c8e",
+   "ccaa": "madrid",
+   "materia": "diseno",
+   "anio": 2026,
+   "conv": "modelo",
+   "tipo": "examen",
+   "url": "https://www.ucm.es/file/check-list-estudiantes-b-diseno-ucm?ver",
+   "pagina": "https://www.ucm.es/convocatoria-alumnos",
+   "enlace": "Guía de trámites para la participación en BIPs",
+   "contexto": "ABIERTA · Ayudas de movilidad de estudiantes en el marco de BIPs aprobados por la UCM, dentro de la acción KA131 del Programa Erasmus+ Curso 2026-27. · Del 19 de noviembre al 2 de diciembre de 2026.",
+   "txt": "corpus/madrid/diseno/2026_modelo_examen_43965c8e.txt",
+   "chars": 5013,
+   "bytes": 340885
   },
   {
    "id": "ccf7ebe5",
@@ -5017,6 +5018,34 @@
    "chars": 5962
   },
   {
+   "id": "ea2026da",
+   "ccaa": "madrid",
+   "materia": "filosofia",
+   "anio": 2026,
+   "conv": "ext",
+   "tipo": "examen",
+   "url": "https://uc3m.es/pruebasacceso/media/pruebasacceso/doc/archivo/doc_horario-pau-extraordinaria-coincidencias-2026/20260218-horario-extraordinaria-coincidencias.pdf",
+   "pagina": "https://uc3m.es/pruebasacceso/calendario-horarios-pruebas",
+   "enlace": "Horario de coincidencias de la convocatoria Extraordinaria 2025-2026",
+   "contexto": "Calendario y horarios de las pruebas · Fechas de celebración de la PAU en 2026 · Fechas y horarios de la PAU 2026",
+   "txt": "corpus/madrid/sin_materia/2026_ext_examen_ea2026da.txt",
+   "chars": 7643
+  },
+  {
+   "id": "d898336f",
+   "ccaa": "madrid",
+   "materia": "filosofia",
+   "anio": 2026,
+   "conv": "ext",
+   "tipo": "examen",
+   "url": "https://www.ucm.es/file/horarios-extraordinaria-con-coincidentes-pau-2026-ap-18-02-2026?ver",
+   "pagina": "https://www.ucm.es/pau-2026",
+   "enlace": "Horarios materias coincidentes",
+   "contexto": "Convocatoria · Calendario convocatoria EXTRAORDINARIA · Horario PAU 2026 extraordinaria julio",
+   "txt": "corpus/madrid/sin_materia/2026_ext_examen_d898336f.txt",
+   "chars": 7643
+  },
+  {
    "id": "c6137551",
    "ccaa": "madrid",
    "materia": "filosofia",
@@ -5451,20 +5480,6 @@
    "chars": 41165
   },
   {
-   "id": "5acf3d1d",
-   "ccaa": "madrid",
-   "materia": "fisica",
-   "anio": 2025,
-   "conv": "modelo",
-   "tipo": "orientaciones",
-   "url": "https://www.ucm.es/file/bip-sta-2024-25-signed?ver",
-   "pagina": "https://www.ucm.es/convocatoria-profesores",
-   "enlace": "Ayudas de movilidad de personal con fines docentes (STA) en el marco de BIPs aprobados por la UCM, dentro de la acción KA131 del Programa Erasmus+ Curso 2025-26",
-   "contexto": "Listado definitivo de adjudicación de plazas (1-6-2026) · CERRADA < · Ayudas de movilidad de personal con fines docentes (STA) en el marco de BIPs aprobados por la UCM, dentro de la acción KA131 del Programa Erasmus+ Curso 2025-26.",
-   "txt": "corpus/madrid/sin_materia/2025_modelo_orientaciones_5acf3d1d.txt",
-   "chars": 16320
-  },
-  {
    "id": "23dc6f91",
    "ccaa": "madrid",
    "materia": "fisica",
@@ -5631,6 +5646,20 @@
    "contexto": "Materias comunes · Materias obligatorias de Modalidad · Materias de Modalidad",
    "txt": "corpus/madrid/fisica/2026_nd_examen_5fa396ff.txt",
    "chars": 27630
+  },
+  {
+   "id": "5acf3d1d",
+   "ccaa": "madrid",
+   "materia": "fisica",
+   "anio": 2026,
+   "conv": "modelo",
+   "tipo": "orientaciones",
+   "url": "https://www.ucm.es/file/bip-sta-2024-25-signed?ver",
+   "pagina": "https://www.ucm.es/convocatoria-profesores",
+   "enlace": "Ayudas de movilidad de personal con fines docentes (STA) en el marco de BIPs aprobados por la UCM, dentro de la acción KA131 del Programa Erasmus+ Curso 2025-26",
+   "contexto": "Listado definitivo de adjudicación de plazas (1-6-2026) · CERRADA < · Ayudas de movilidad de personal con fines docentes (STA) en el marco de BIPs aprobados por la UCM, dentro de la acción KA131 del Programa Erasmus+ Curso 2025-26.",
+   "txt": "corpus/madrid/sin_materia/2025_modelo_orientaciones_5acf3d1d.txt",
+   "chars": 16320
   },
   {
    "id": "53a65da8",
@@ -6417,6 +6446,20 @@
    "chars": 18421
   },
   {
+   "id": "487273b7",
+   "ccaa": "madrid",
+   "materia": "frances",
+   "anio": 2026,
+   "conv": "modelo",
+   "tipo": "examen",
+   "url": "https://drive.google.com/file/d/1i7ULSCxUP6EM9CXXPaiTvfakKALG75ba/view?usp=drive_link",
+   "pagina": "https://www.uc3m.es/ss/Satellite/evau/es/TextoMixta/1371318815066/",
+   "enlace": "Francés",
+   "contexto": "Materias obligatorias de Modalidad · Materias de Modalidad · Idiomas Adicionales",
+   "txt": "corpus/madrid/frances/2026_nd_examen_487273b7.txt",
+   "chars": 18421
+  },
+  {
    "id": "9841f29e",
    "ccaa": "madrid",
    "materia": "frances",
@@ -6443,20 +6486,6 @@
    "contexto": "Materias obligatorias de Modalidad · Materias de Modalidad · Segunda Lengua Extranjera",
    "txt": "corpus/madrid/frances/2026_nd_examen_0ceeda27.txt",
    "chars": 19321
-  },
-  {
-   "id": "487273b7",
-   "ccaa": "madrid",
-   "materia": "frances",
-   "anio": 2026,
-   "conv": "nd",
-   "tipo": "examen",
-   "url": "https://drive.google.com/file/d/1i7ULSCxUP6EM9CXXPaiTvfakKALG75ba/view?usp=drive_link",
-   "pagina": "https://www.uc3m.es/ss/Satellite/evau/es/TextoMixta/1371318815066/",
-   "enlace": "Francés",
-   "contexto": "Materias obligatorias de Modalidad · Materias de Modalidad · Idiomas Adicionales",
-   "txt": "corpus/madrid/frances/2026_nd_examen_487273b7.txt",
-   "chars": 18421
   },
   {
    "id": "9b529c00",
@@ -7107,7 +7136,7 @@
    "ccaa": "madrid",
    "materia": "geografia",
    "anio": 2025,
-   "conv": "nd",
+   "conv": "modelo",
    "tipo": "examen",
    "url": "https://www.ucm.es/file/geoh24?ver",
    "pagina": "https://www.ucm.es/erasmus24-25",
@@ -7257,6 +7286,20 @@
    "chars": 20290
   },
   {
+   "id": "7c21c922",
+   "ccaa": "madrid",
+   "materia": "geografia",
+   "anio": 2026,
+   "conv": "modelo",
+   "tipo": "criterios",
+   "url": "https://www.ucm.es/file/resolucion-de-aprobacion-5-de-marzo-socia-docx-signed?ver",
+   "pagina": "https://www.ucm.es/convocatoria-profesores",
+   "enlace": "Resolución parcial de propuestas seleccionadas (5-3-2026).",
+   "contexto": "CERRADA · Convocatoria de Programas intensivos combinados con participación de la Universidad Complutense de Madrid en calidad de entidad socia curso 2025-2026 · Hasta el 26 de marzo de 2026",
+   "txt": "corpus/madrid/sin_materia/2026_modelo_criterios_7c21c922.txt",
+   "chars": 4700
+  },
+  {
    "id": "8d1ad9ba",
    "ccaa": "madrid",
    "materia": "geografia",
@@ -7289,7 +7332,7 @@
    "ccaa": "madrid",
    "materia": "geografia",
    "anio": 2026,
-   "conv": "nd",
+   "conv": "modelo",
    "tipo": "examen",
    "url": "https://www.ucm.es/file/fgeh25?ver",
    "pagina": "https://www.ucm.es/convocatoria-erasmus-25-26",
@@ -8363,6 +8406,20 @@
    "chars": 12915
   },
   {
+   "id": "facfd950",
+   "ccaa": "madrid",
+   "materia": "griego",
+   "anio": 2026,
+   "conv": "modelo",
+   "tipo": "examen",
+   "url": "https://drive.google.com/file/d/1wWe8ha4ZriYS_GSOzlMcL4s5dlJAH2IN/view?usp=drive_link",
+   "pagina": "https://www.uc3m.es/ss/Satellite/evau/es/TextoMixta/1371318815066/",
+   "enlace": "Griego II",
+   "contexto": "Materias comunes · Materias obligatorias de Modalidad · Materias de Modalidad",
+   "txt": "corpus/madrid/griego/2026_nd_examen_facfd950.txt",
+   "chars": 12805
+  },
+  {
    "id": "17ea8470",
    "ccaa": "madrid",
    "materia": "griego",
@@ -8375,20 +8432,6 @@
    "contexto": "Materias comunes · Materias obligatorias de Modalidad · Materias de Modalidad",
    "txt": "corpus/madrid/griego/2026_nd_examen_17ea8470.txt",
    "chars": 12195
-  },
-  {
-   "id": "facfd950",
-   "ccaa": "madrid",
-   "materia": "griego",
-   "anio": 2026,
-   "conv": "nd",
-   "tipo": "examen",
-   "url": "https://drive.google.com/file/d/1wWe8ha4ZriYS_GSOzlMcL4s5dlJAH2IN/view?usp=drive_link",
-   "pagina": "https://www.uc3m.es/ss/Satellite/evau/es/TextoMixta/1371318815066/",
-   "enlace": "Griego II",
-   "contexto": "Materias comunes · Materias obligatorias de Modalidad · Materias de Modalidad",
-   "txt": "corpus/madrid/griego/2026_nd_examen_facfd950.txt",
-   "chars": 12805
   },
   {
    "id": "12f97900",
@@ -8582,7 +8625,7 @@
    "url": "https://uc3m.es/pruebasacceso/media/pruebasacceso/doc/archivo/doc_resolucion-dislexia/resolucion-dislexia---dgueas---adaptacion-2023---firmada---27-04-2023.pdf",
    "pagina": "https://uc3m.es/pruebasacceso/adaptaciones-evau",
    "enlace": "Resolución del Director Gral. de Universidades y Enseñanzas Artísticas Superiores, por la que se establecen medidas y adaptaciones para los alumnos con dislexia",
-   "contexto": "Buscar en: · Adaptaciones en la PAU · del 1 de diciembre de 2025 al 20 de enero de 2026.",
+   "contexto": "Buscar en: · Adaptaciones en la PAU · del 1 de diciembre de 2026 al 15 de enero de 2027.",
    "txt": "corpus/madrid/sin_materia/2023_nd_criterios_31e0dd1d.txt",
    "chars": 25935
   },
@@ -9357,6 +9400,20 @@
    "chars": 6228
   },
   {
+   "id": "30452e46",
+   "ccaa": "madrid",
+   "materia": "historiaarte",
+   "anio": 2026,
+   "conv": "modelo",
+   "tipo": "examen",
+   "url": "https://drive.google.com/file/d/1VT3BeeBQgLxwLl3-JUU7nJpP3dxN9D6O/view?usp=drive_link",
+   "pagina": "https://www.uc3m.es/ss/Satellite/evau/es/TextoMixta/1371318815066/",
+   "enlace": "Historia del Arte",
+   "contexto": "Materias comunes · Materias obligatorias de Modalidad · Materias de Modalidad",
+   "txt": "corpus/madrid/historiaarte/2026_nd_examen_30452e46.txt",
+   "chars": 6228
+  },
+  {
    "id": "b0b601a6",
    "ccaa": "madrid",
    "materia": "historiaarte",
@@ -9369,20 +9426,6 @@
    "contexto": "Materias comunes · Materias obligatorias de Modalidad · Materias de Modalidad",
    "txt": "corpus/madrid/historiaarte/2026_nd_examen_b0b601a6.txt",
    "chars": 17113
-  },
-  {
-   "id": "30452e46",
-   "ccaa": "madrid",
-   "materia": "historiaarte",
-   "anio": 2026,
-   "conv": "nd",
-   "tipo": "examen",
-   "url": "https://drive.google.com/file/d/1VT3BeeBQgLxwLl3-JUU7nJpP3dxN9D6O/view?usp=drive_link",
-   "pagina": "https://www.uc3m.es/ss/Satellite/evau/es/TextoMixta/1371318815066/",
-   "enlace": "Historia del Arte",
-   "contexto": "Materias comunes · Materias obligatorias de Modalidad · Materias de Modalidad",
-   "txt": "corpus/madrid/historiaarte/2026_nd_examen_30452e46.txt",
-   "chars": 6228
   },
   {
    "id": "920eef67",
@@ -10757,6 +10800,20 @@
    "chars": 5698
   },
   {
+   "id": "8b03a526",
+   "ccaa": "madrid",
+   "materia": "italiano",
+   "anio": 2026,
+   "conv": "ext",
+   "tipo": "examen",
+   "url": "https://www.ucm.es/file/anexo-7?ver",
+   "pagina": "https://www.ucm.es/listado-de-bips-ofertados-2025-2026",
+   "enlace": "Exploring Soft Materials: from Molecules to Biomolecules Alma Mater Studiorum - Universita di Bologna, Italia.",
+   "contexto": "Corrección de errores (9-4-2026). · Listado definitivo de adjudicación de plazas (22-4-2026). · Anexo VII - Exploring Soft Materials: from Molecules to Biomolecules Alma Mater Studiorum - Universita di Bologna, Italia. Plazo de solicitud de",
+   "txt": "corpus/madrid/italiano/2026_nd_examen_8b03a526.txt",
+   "chars": 2580
+  },
+  {
    "id": "95844abb",
    "ccaa": "madrid",
    "materia": "italiano",
@@ -10769,20 +10826,6 @@
    "contexto": "Resolución provisional de solicitudes admitidas y excluidas (30/10/2026) · Resolución definitiva de propuestas admitidas a evaluación y propuestas excluidas (10/11/2026) . · Resolución de aprobación de BIPs en los que la UCM participará en ",
    "txt": "corpus/madrid/sin_materia/2026_modelo_criterios_95844abb.txt",
    "chars": 2381
-  },
-  {
-   "id": "7c21c922",
-   "ccaa": "madrid",
-   "materia": "italiano",
-   "anio": 2026,
-   "conv": "modelo",
-   "tipo": "criterios",
-   "url": "https://www.ucm.es/file/resolucion-de-aprobacion-5-de-marzo-socia-docx-signed?ver",
-   "pagina": "https://www.ucm.es/convocatoria-profesores",
-   "enlace": "Resolución parcial de propuestas seleccionadas (5-3-2026).",
-   "contexto": "CERRADA · Convocatoria de Programas intensivos combinados con participación de la Universidad Complutense de Madrid en calidad de entidad socia curso 2025-2026 · Hasta el 26 de marzo de 2026",
-   "txt": "corpus/madrid/sin_materia/2026_modelo_criterios_7c21c922.txt",
-   "chars": 4700
   },
   {
    "id": "e73768ab",
@@ -10937,20 +10980,6 @@
    "contexto": "Exámenes PAU 2026 · Exámenes PAU 2026 Convocatoria Ordinaria · Materias comunes",
    "txt": "corpus/madrid/italiano/2026_ord_examen_e5977a89.txt",
    "chars": 7528
-  },
-  {
-   "id": "8b03a526",
-   "ccaa": "madrid",
-   "materia": "italiano",
-   "anio": 2026,
-   "conv": "ord",
-   "tipo": "examen",
-   "url": "https://www.ucm.es/file/anexo-7?ver",
-   "pagina": "https://www.ucm.es/listado-de-bips-ofertados-2025-2026",
-   "enlace": "Exploring Soft Materials: from Molecules to Biomolecules Alma Mater Studiorum - Universita di Bologna, Italia.",
-   "contexto": "Corrección de errores (9-4-2026). · Listado definitivo de adjudicación de plazas (22-4-2026). · Anexo VII - Exploring Soft Materials: from Molecules to Biomolecules Alma Mater Studiorum - Universita di Bologna, Italia. Plazo de solicitud de",
-   "txt": "corpus/madrid/italiano/2026_nd_examen_8b03a526.txt",
-   "chars": 2580
   },
   {
    "id": "4566df03",
@@ -11891,20 +11920,6 @@
    "chars": 20287
   },
   {
-   "id": "562840c3",
-   "ccaa": "madrid",
-   "materia": "lengua",
-   "anio": 2025,
-   "conv": "modelo",
-   "tipo": "criterios",
-   "url": "https://www.ucm.es/file/ok-criterios-generales-de-correccion-ap-c-o-17-11-2025?ver",
-   "pagina": "https://www.ucm.es/modelos-de-examen-y-criterios-generales-de-evaluacion-",
-   "enlace": "Criterios generales de corrección 2025-2026",
-   "contexto": "Modelos de examen PAU (Orientativos) · Criterios de corrección 2026-2027 · PENDIENTES DE PUBLICACIÓN PAU 2027",
-   "txt": "corpus/madrid/sin_materia/2025_modelo_criterios_562840c3.txt",
-   "chars": 4724
-  },
-  {
    "id": "ff5d2451",
    "ccaa": "madrid",
    "materia": "lengua",
@@ -12057,6 +12072,20 @@
    "contexto": "Modelos de Examen · Convocatoria Ordinaria · Convocatoria Extraordinaria",
    "txt": "corpus/madrid/lengua/2026_ext_examen_85646400.txt",
    "chars": 23809
+  },
+  {
+   "id": "562840c3",
+   "ccaa": "madrid",
+   "materia": "lengua",
+   "anio": 2026,
+   "conv": "modelo",
+   "tipo": "criterios",
+   "url": "https://www.ucm.es/file/ok-criterios-generales-de-correccion-ap-c-o-17-11-2025?ver",
+   "pagina": "https://www.ucm.es/modelos-de-examen-y-criterios-generales-de-evaluacion-",
+   "enlace": "Criterios generales de corrección 2025-2026",
+   "contexto": "Modelos de examen PAU (Orientativos) · Criterios de corrección 2026-2027 · PENDIENTES DE PUBLICACIÓN PAU 2027",
+   "txt": "corpus/madrid/sin_materia/2025_modelo_criterios_562840c3.txt",
+   "chars": 4724
   },
   {
    "id": "5e3c9008",
@@ -12344,7 +12373,7 @@
    "materia": "literaturadram",
    "anio": 2026,
    "conv": "modelo",
-   "tipo": "criterios",
+   "tipo": "examen",
    "url": "https://www.ucm.es/file/2027-modelo-literatura-dramatica-con-soluciones-y-listas-11-10",
    "pagina": "https://www.ucm.es/modelos-de-examen-y-criterios-generales-de-evaluacion-",
    "enlace": "LITERATURA DRÁMATICA",
@@ -12357,7 +12386,7 @@
    "ccaa": "madrid",
    "materia": "literaturadram",
    "anio": 2026,
-   "conv": "nd",
+   "conv": "modelo",
    "tipo": "examen",
    "url": "https://drive.google.com/file/d/1DlXFluQZKB1F9Gey6Lg9tYTOs2zwCuu1/view?usp=drive_link",
    "pagina": "https://www.uc3m.es/ss/Satellite/evau/es/TextoMixta/1371318815066/",
@@ -12631,6 +12660,20 @@
    "contexto": "Prueba de Acceso a la Universidad (PAU) · Acceso a Grado para titulados de bachillerato, técnicos superiores de FP o equivalentes. · SI HA REALIZADO EL PAGO DE LA MATRÍCULA DE LA PAU 2026 con tarjeta aquí podrá descargarse el justificante d",
    "txt": "corpus/madrid/sin_materia/2026_nd_examen_1b6f3d71.txt",
    "chars": 3524
+  },
+  {
+   "id": "9aaf9ce9",
+   "ccaa": "madrid",
+   "materia": "matccss",
+   "anio": 2026,
+   "conv": "ord",
+   "tipo": "examen",
+   "url": "https://uc3m.es/pruebasacceso/media/pruebasacceso/doc/archivo/doc_horario-pau_ordinaria_2026/2026.01.23-acuerdo-aprobacion-horario-convocatoria-ordinaria.pdf",
+   "pagina": "https://uc3m.es/pruebasacceso/calendario-horarios-pruebas",
+   "enlace": "Horario PAU 2026 Convocatoria Ordinaria",
+   "contexto": "Calendario y horarios de las pruebas · Fechas de celebración de la PAU en 2026 · Fechas y horarios de la PAU 2026",
+   "txt": "corpus/madrid/sin_materia/2026_ord_examen_9aaf9ce9.txt",
+   "chars": 4284
   },
   {
    "id": "5f657007",
@@ -12987,7 +13030,7 @@
    "ccaa": "madrid",
    "materia": "matematicas2",
    "anio": 2025,
-   "conv": "nd",
+   "conv": "modelo",
    "tipo": "examen",
    "url": "https://www.ucm.es/file/mat24?ver",
    "pagina": "https://www.ucm.es/erasmus24-25",
@@ -13197,7 +13240,7 @@
    "ccaa": "madrid",
    "materia": "matematicas2",
    "anio": 2026,
-   "conv": "nd",
+   "conv": "modelo",
    "tipo": "examen",
    "url": "https://www.ucm.es/file/fmat25?ver",
    "pagina": "https://www.ucm.es/convocatoria-erasmus-25-26",
@@ -13361,6 +13404,20 @@
    "chars": 48562
   },
   {
+   "id": "df397ec6",
+   "ccaa": "madrid",
+   "materia": "movimientos",
+   "anio": 2026,
+   "conv": "modelo",
+   "tipo": "examen",
+   "url": "https://drive.google.com/file/d/1CQZ_F3JAN65HZJloWjz3HAje8QrP7zXe/view?usp=drive_link",
+   "pagina": "https://www.uc3m.es/ss/Satellite/evau/es/TextoMixta/1371318815066/",
+   "enlace": "Movimientos Culturales y Artísticos",
+   "contexto": "Materias comunes · Materias obligatorias de Modalidad · Materias de Modalidad",
+   "txt": "corpus/madrid/movimientos/2026_nd_examen_df397ec6.txt",
+   "chars": 48562
+  },
+  {
    "id": "16c2271f",
    "ccaa": "madrid",
    "materia": "movimientos",
@@ -13375,20 +13432,6 @@
    "chars": 17710
   },
   {
-   "id": "df397ec6",
-   "ccaa": "madrid",
-   "materia": "movimientos",
-   "anio": 2026,
-   "conv": "nd",
-   "tipo": "examen",
-   "url": "https://drive.google.com/file/d/1CQZ_F3JAN65HZJloWjz3HAje8QrP7zXe/view?usp=drive_link",
-   "pagina": "https://www.uc3m.es/ss/Satellite/evau/es/TextoMixta/1371318815066/",
-   "enlace": "Movimientos Culturales y Artísticos",
-   "contexto": "Materias comunes · Materias obligatorias de Modalidad · Materias de Modalidad",
-   "txt": "corpus/madrid/movimientos/2026_nd_examen_df397ec6.txt",
-   "chars": 48562
-  },
-  {
    "id": "33427093",
    "ccaa": "madrid",
    "materia": "movimientos",
@@ -13401,6 +13444,20 @@
    "contexto": "EXÁMENES días 1 y 2 de junio · EXÁMENES día 3 de junio · EXÁMENES día 4 de junio",
    "txt": "corpus/madrid/movimientos/2026_ord_examen_33427093.txt",
    "chars": 17278
+  },
+  {
+   "id": "2ca20361",
+   "ccaa": "madrid",
+   "materia": "movimientos",
+   "anio": 2026,
+   "conv": "ord",
+   "tipo": "examen",
+   "url": "https://www.ucm.es/file/horarios-ordinaria-con-coincidentes-pau-2026-ap-18-02-2026?ver",
+   "pagina": "https://www.ucm.es/pau-2026",
+   "enlace": "Horario materias coincidentes",
+   "contexto": "Convocatoria · Calendario convocatoria ORDINARIA · Horario PAU 2026 ordinaria junio",
+   "txt": "corpus/madrid/sin_materia/2026_ord_examen_2ca20361.txt",
+   "chars": 10445
   },
   {
    "id": "cc920c71",
@@ -13613,20 +13670,6 @@
    "chars": 26437
   },
   {
-   "id": "ea2026da",
-   "ccaa": "madrid",
-   "materia": "musica",
-   "anio": 2026,
-   "conv": "ext",
-   "tipo": "examen",
-   "url": "https://uc3m.es/pruebasacceso/media/pruebasacceso/doc/archivo/doc_horario-pau-extraordinaria-coincidencias-2026/20260218-horario-extraordinaria-coincidencias.pdf",
-   "pagina": "https://uc3m.es/pruebasacceso/calendario-horarios-pruebas",
-   "enlace": "Horario de coincidencias de la convocatoria Extraordinaria 2025-2026",
-   "contexto": "Calendario y horarios de las pruebas · Fechas de celebración de la PAU en 2026 · Fechas y horarios de la PAU 2026",
-   "txt": "corpus/madrid/sin_materia/2026_ext_examen_ea2026da.txt",
-   "chars": 7643
-  },
-  {
    "id": "f56d3954",
    "ccaa": "madrid",
    "materia": "musica",
@@ -13695,20 +13738,6 @@
    "contexto": "EXÁMENES día 30 de junio de 2026 · EXÁMENES día 1 de julio de 2026 · EXÁMENES día 2 de julio de 2026",
    "txt": "corpus/madrid/musica/2026_ext_examen_48d25981.txt",
    "chars": 20493
-  },
-  {
-   "id": "d898336f",
-   "ccaa": "madrid",
-   "materia": "musica",
-   "anio": 2026,
-   "conv": "ext",
-   "tipo": "examen",
-   "url": "https://www.ucm.es/file/horarios-extraordinaria-con-coincidentes-pau-2026-ap-18-02-2026?ver",
-   "pagina": "https://www.ucm.es/pau-2026",
-   "enlace": "Horarios materias coincidentes",
-   "contexto": "Convocatoria · Calendario convocatoria EXTRAORDINARIA · Horario PAU 2026 extraordinaria julio",
-   "txt": "corpus/madrid/sin_materia/2026_ext_examen_d898336f.txt",
-   "chars": 7643
   },
   {
    "id": "c384053b",
@@ -14929,6 +14958,34 @@
    "chars": 28454
   },
   {
+   "id": "f6728d8e",
+   "ccaa": "madrid",
+   "materia": "tecnologia",
+   "anio": 2026,
+   "conv": "ext",
+   "tipo": "examen",
+   "url": "https://uc3m.es/pruebasacceso/media/pruebasacceso/doc/archivo/doc_horario-pau_extraordinaria_2026/2026.01.23-acuerdo-aprobacion-horario-convocatoria-extraordinaria.pdf",
+   "pagina": "https://uc3m.es/pruebasacceso/calendario-horarios-pruebas",
+   "enlace": "Horario PAU 2026 Convocatoria Extraordinaria",
+   "contexto": "Calendario y horarios de las pruebas · Fechas de celebración de la PAU en 2026 · Fechas y horarios de la PAU 2026",
+   "txt": "corpus/madrid/sin_materia/2026_ext_examen_f6728d8e.txt",
+   "chars": 2949
+  },
+  {
+   "id": "e5756a92",
+   "ccaa": "madrid",
+   "materia": "tecnologia",
+   "anio": 2026,
+   "conv": "ext",
+   "tipo": "examen",
+   "url": "https://www.ucm.es/file/2026-01-23-acuerdo-aprobacion-horario-convocatoria-extraordinaria?ver",
+   "pagina": "https://www.ucm.es/pau-2026",
+   "enlace": "Horario PAU 2026 extraordinaria julio",
+   "contexto": "Convocatoria · Calendario convocatoria EXTRAORDINARIA · Horario PAU 2026 extraordinaria julio",
+   "txt": "corpus/madrid/sin_materia/2026_ext_examen_e5756a92.txt",
+   "chars": 3356
+  },
+  {
    "id": "89bd35a3",
    "ccaa": "madrid",
    "materia": "tecnologia",
@@ -15013,6 +15070,20 @@
    "chars": 19478
   },
   {
+   "id": "f084b964",
+   "ccaa": "madrid",
+   "materia": "tecnologia",
+   "anio": 2026,
+   "conv": "modelo",
+   "tipo": "examen",
+   "url": "https://drive.google.com/file/d/1uXLuLL8V5XRycSv9cVocV-qmWFDAfs2i/view?usp=drive_link",
+   "pagina": "https://www.uc3m.es/ss/Satellite/evau/es/TextoMixta/1371318815066/",
+   "enlace": "Tecnología e Ingeniería II",
+   "contexto": "Materias comunes · Materias obligatorias de Modalidad · Materias de Modalidad",
+   "txt": "corpus/madrid/tecnologia/2026_nd_examen_f084b964.txt",
+   "chars": 19478
+  },
+  {
    "id": "8c9bfcdd",
    "ccaa": "madrid",
    "materia": "tecnologia",
@@ -15039,20 +15110,6 @@
    "contexto": "Materias comunes · Materias obligatorias de Modalidad · Materias de Modalidad",
    "txt": "corpus/madrid/tecnologia/2026_nd_examen_1a12ee70.txt",
    "chars": 25131
-  },
-  {
-   "id": "f084b964",
-   "ccaa": "madrid",
-   "materia": "tecnologia",
-   "anio": 2026,
-   "conv": "nd",
-   "tipo": "examen",
-   "url": "https://drive.google.com/file/d/1uXLuLL8V5XRycSv9cVocV-qmWFDAfs2i/view?usp=drive_link",
-   "pagina": "https://www.uc3m.es/ss/Satellite/evau/es/TextoMixta/1371318815066/",
-   "enlace": "Tecnología e Ingeniería II",
-   "contexto": "Materias comunes · Materias obligatorias de Modalidad · Materias de Modalidad",
-   "txt": "corpus/madrid/tecnologia/2026_nd_examen_f084b964.txt",
-   "chars": 19478
   },
   {
    "id": "1ab92f8f",
@@ -15881,6 +15938,76 @@
    "chars": 6828
   },
   {
+   "id": "ac43cc3e",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2022,
+   "conv": "ext",
+   "tipo": "examen",
+   "url": "https://bouc.ucm.es/pdf/4606.pdf",
+   "pagina": "https://www.ucm.es/escala-auxiliar-administrativa-2022",
+   "enlace": "BOUC (enlace)",
+   "contexto": "Universidad Complutense de Madrid · Escala Auxiliar Administrativa 2022 · Convocatoria",
+   "txt": "corpus/madrid/sin_materia/2022_nd_examen_ac43cc3e.txt",
+   "chars": 82816
+  },
+  {
+   "id": "2970ed81",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2022,
+   "conv": "ext",
+   "tipo": "examen",
+   "url": "https://bouc.ucm.es/pdf/4607.pdf",
+   "pagina": "https://www.ucm.es/escala-auxiliares-de-biblioteca-2022",
+   "enlace": "BOUC (enlace)",
+   "contexto": "Universidad Complutense de Madrid · Escala Auxiliares de Biblioteca 2022 · Convocatoria",
+   "txt": "corpus/madrid/sin_materia/2022_nd_examen_2970ed81.txt",
+   "chars": 81051
+  },
+  {
+   "id": "6afd6ab0",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2022,
+   "conv": "ext",
+   "tipo": "examen",
+   "url": "https://www.ucm.es/file/examen-c2-definitivo-portada?ver",
+   "pagina": "https://www.ucm.es/escala-auxiliares-de-biblioteca-2022",
+   "enlace": "Cuestionario de preguntas",
+   "contexto": "Relación de opositores por aula · Adaptaciones concedidas · Primer ejercicio",
+   "txt": "corpus/madrid/sin_materia/2022_nd_examen_6afd6ab0.txt",
+   "chars": 64364
+  },
+  {
+   "id": "c2b5a368",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2022,
+   "conv": "ext",
+   "tipo": "examen",
+   "url": "https://www.ucm.es/file/plantilla-definitiva-2-ejercicio-20-de-noviembre-firmado?ver",
+   "pagina": "https://www.ucm.es/escala-administrativa-c1-res-28-02-2022",
+   "enlace": "Acuerdo de 28 de noviembre de 2022, del Tribunal calificador del proceso selectivo para ingreso, por el sistema de acceso libre, en la Escala Administrativa de ",
+   "contexto": "Nota informativa · Nombramiento de Funcionarios de carrera · Segundo ejercicio",
+   "txt": "corpus/madrid/sin_materia/2022_nd_examen_c2b5a368.txt",
+   "chars": 4265
+  },
+  {
+   "id": "3d1f680c",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2022,
+   "conv": "ext",
+   "tipo": "examen",
+   "url": "https://www.ucm.es/file/resolucion-examen-definitivo-24102022?ver",
+   "pagina": "https://www.ucm.es/escala-administrativa-c1-res-28-02-2022",
+   "enlace": "Acuerdo de 24 de octubre de 2022 de Tribunal calificador del proceso selectivo para ingreso, por el sistema de acceso libre en la Escala Administrativa de la UC",
+   "contexto": "Segundo ejercicio · Relación de opositores/aula · Primer ejercicio",
+   "txt": "corpus/madrid/sin_materia/2022_nd_examen_3d1f680c.txt",
+   "chars": 6317
+  },
+  {
    "id": "96d325cf",
    "ccaa": "madrid",
    "materia": null,
@@ -16005,34 +16132,6 @@
    "contexto": "Resolución de 23 de marzo, del Tribunal Calificador, por la que se publica la valoración definitiva de méritos de la fase de concurso de los aspirantes que han superado la fase de oposición del proceso selectivo para el ingreso, por el sist",
    "txt": "corpus/madrid/sin_materia/2022_nd_criterios_39da81e1.txt",
    "chars": 2554
-  },
-  {
-   "id": "ac43cc3e",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2022,
-   "conv": "modelo",
-   "tipo": "examen",
-   "url": "https://bouc.ucm.es/pdf/4606.pdf",
-   "pagina": "https://www.ucm.es/escala-auxiliar-administrativa-2022",
-   "enlace": "BOUC (enlace)",
-   "contexto": "Universidad Complutense de Madrid · Escala Auxiliar Administrativa 2022 · Convocatoria",
-   "txt": "corpus/madrid/sin_materia/2022_nd_examen_ac43cc3e.txt",
-   "chars": 82816
-  },
-  {
-   "id": "2970ed81",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2022,
-   "conv": "modelo",
-   "tipo": "examen",
-   "url": "https://bouc.ucm.es/pdf/4607.pdf",
-   "pagina": "https://www.ucm.es/escala-auxiliares-de-biblioteca-2022",
-   "enlace": "BOUC (enlace)",
-   "contexto": "Universidad Complutense de Madrid · Escala Auxiliares de Biblioteca 2022 · Convocatoria",
-   "txt": "corpus/madrid/sin_materia/2022_nd_examen_2970ed81.txt",
-   "chars": 81051
   },
   {
    "id": "c28470a8",
@@ -16315,20 +16414,6 @@
    "chars": 2103
   },
   {
-   "id": "62688318",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2022,
-   "conv": "modelo",
-   "tipo": "examen",
-   "url": "https://www.ucm.es/file/rhp-40000884-c1-aprobados-eje1-tgral?ver",
-   "pagina": "https://www.ucm.es/escala-administrativa-c1-res-28-02-2022",
-   "enlace": "Turno general",
-   "contexto": "Segundo ejercicio · Relación de opositores/aula · Primer ejercicio",
-   "txt": "corpus/madrid/sin_materia/2022_modelo_examen_62688318.txt",
-   "chars": 129725
-  },
-  {
    "id": "dc42e676",
    "ccaa": "madrid",
    "materia": null,
@@ -16593,6 +16678,48 @@
    "contexto": "Fase de oposición · Segundo ejercicio · Acuerdo de 24 de enero de 2022, del Tribunal calificador del proceso selectivo para el ingreso, por el sistema de promoción interna, en la Escala Facultativa de Archivos, Bibliotecas y Museos de la Un",
    "txt": "corpus/madrid/sin_materia/2022_modelo_examen_061f0f73.txt",
    "chars": 1018
+  },
+  {
+   "id": "03f86ee4",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2022,
+   "conv": "modelo",
+   "tipo": "examen",
+   "url": "https://www.ucm.es/file/resolucion-rector-puestos-a-ofertar-c1-1-.report?ver",
+   "pagina": "https://www.ucm.es/escala-administrativa-c1-2022",
+   "enlace": "Resolución de 4 de noviembre de 2022, de la Universidad Complutense de Madrid, por la que se aprueba la relación de puestos a ofertar a los aspirantes que han s",
+   "contexto": "Nota informativa · Nombramiento de Funcionarios de carrera en la Escala Administrativa · Aspirantes que han superado el proceso selectivo",
+   "txt": "corpus/madrid/sin_materia/2022_nd_examen_03f86ee4.txt",
+   "chars": 6784
+  },
+  {
+   "id": "fef4ef10",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2022,
+   "conv": "modelo",
+   "tipo": "examen",
+   "url": "https://www.ucm.es/file/publicacion-bocm-admitidos-y-excluidos-prov?ver=n",
+   "pagina": "https://www.ucm.es/escala-administrativa-c1-2022",
+   "enlace": "Resolución de 19 de mayo de 2022 de la Universidad Complutense de Madrid, por la que se aprueba la lista provisional de aspirantes admitidos y excluidos en el p",
+   "contexto": "Nota informativa · Lista definitiva de aspirantes admitidos · Lista provisional de admitidos y excluidos",
+   "txt": "corpus/madrid/sin_materia/2022_nd_examen_fef4ef10.txt",
+   "chars": 3697
+  },
+  {
+   "id": "2329fee3",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2022,
+   "conv": "modelo",
+   "tipo": "examen",
+   "url": "https://www.ucm.es/file/resolucion-rector-puestos-a-ofertar-a2-admon-report",
+   "pagina": "https://www.ucm.es/escala-gestion-universitaria-pi-2021",
+   "enlace": "Resolución de 25 de febrero de 2022, de la Universidad Complutense de Madrid, por la que se aprueba la relación de puestos a ofertar a los aspirantes que han su",
+   "contexto": "Nombramiento de Funcionarios de la Escala de Gestión Universitaria · Aspirantes que han superado el proceso selectivo · Resolución de 25 de febrero de 2022, de la Universidad Complutense de Madrid, por la que se aprueba la relación de puest",
+   "txt": "corpus/madrid/sin_materia/2022_nd_examen_2329fee3.txt",
+   "chars": 6813
   },
   {
    "id": "a9bc961a",
@@ -16861,20 +16988,6 @@
    "chars": 1521
   },
   {
-   "id": "03f86ee4",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2022,
-   "conv": "nd",
-   "tipo": "examen",
-   "url": "https://www.ucm.es/file/resolucion-rector-puestos-a-ofertar-c1-1-.report?ver",
-   "pagina": "https://www.ucm.es/escala-administrativa-c1-2022",
-   "enlace": "Resolución de 4 de noviembre de 2022, de la Universidad Complutense de Madrid, por la que se aprueba la relación de puestos a ofertar a los aspirantes que han s",
-   "contexto": "Nota informativa · Nombramiento de Funcionarios de carrera en la Escala Administrativa · Aspirantes que han superado el proceso selectivo",
-   "txt": "corpus/madrid/sin_materia/2022_nd_examen_03f86ee4.txt",
-   "chars": 6784
-  },
-  {
    "id": "ce727314",
    "ccaa": "madrid",
    "materia": null,
@@ -16917,20 +17030,6 @@
    "chars": 22439
   },
   {
-   "id": "fef4ef10",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2022,
-   "conv": "nd",
-   "tipo": "examen",
-   "url": "https://www.ucm.es/file/publicacion-bocm-admitidos-y-excluidos-prov?ver=n",
-   "pagina": "https://www.ucm.es/escala-administrativa-c1-2022",
-   "enlace": "Resolución de 19 de mayo de 2022 de la Universidad Complutense de Madrid, por la que se aprueba la lista provisional de aspirantes admitidos y excluidos en el p",
-   "contexto": "Nota informativa · Lista definitiva de aspirantes admitidos · Lista provisional de admitidos y excluidos",
-   "txt": "corpus/madrid/sin_materia/2022_nd_examen_fef4ef10.txt",
-   "chars": 3697
-  },
-  {
    "id": "198e5ab8",
    "ccaa": "madrid",
    "materia": null,
@@ -16943,34 +17042,6 @@
    "contexto": "Nota informativa · Nombramiento de Funcionarios de carrera · Segundo Ejercicio",
    "txt": "corpus/madrid/sin_materia/2022_nd_examen_198e5ab8.txt",
    "chars": 65971
-  },
-  {
-   "id": "6afd6ab0",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2022,
-   "conv": "nd",
-   "tipo": "examen",
-   "url": "https://www.ucm.es/file/examen-c2-definitivo-portada?ver",
-   "pagina": "https://www.ucm.es/escala-auxiliares-de-biblioteca-2022",
-   "enlace": "Cuestionario de preguntas",
-   "contexto": "Relación de opositores por aula · Adaptaciones concedidas · Primer ejercicio",
-   "txt": "corpus/madrid/sin_materia/2022_nd_examen_6afd6ab0.txt",
-   "chars": 64364
-  },
-  {
-   "id": "c2b5a368",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2022,
-   "conv": "nd",
-   "tipo": "examen",
-   "url": "https://www.ucm.es/file/plantilla-definitiva-2-ejercicio-20-de-noviembre-firmado?ver",
-   "pagina": "https://www.ucm.es/escala-administrativa-c1-res-28-02-2022",
-   "enlace": "Acuerdo de 28 de noviembre de 2022, del Tribunal calificador del proceso selectivo para ingreso, por el sistema de acceso libre, en la Escala Administrativa de ",
-   "contexto": "Nota informativa · Nombramiento de Funcionarios de carrera · Segundo ejercicio",
-   "txt": "corpus/madrid/sin_materia/2022_nd_examen_c2b5a368.txt",
-   "chars": 4265
   },
   {
    "id": "b58d559c",
@@ -17041,20 +17112,6 @@
    "contexto": "Segundo ejercicio · Relación de opositores/aula · Primer ejercicio",
    "txt": "corpus/madrid/sin_materia/2022_nd_examen_7563d416.txt",
    "chars": 1489
-  },
-  {
-   "id": "3d1f680c",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2022,
-   "conv": "nd",
-   "tipo": "examen",
-   "url": "https://www.ucm.es/file/resolucion-examen-definitivo-24102022?ver",
-   "pagina": "https://www.ucm.es/escala-administrativa-c1-res-28-02-2022",
-   "enlace": "Acuerdo de 24 de octubre de 2022 de Tribunal calificador del proceso selectivo para ingreso, por el sistema de acceso libre en la Escala Administrativa de la UC",
-   "contexto": "Segundo ejercicio · Relación de opositores/aula · Primer ejercicio",
-   "txt": "corpus/madrid/sin_materia/2022_nd_examen_3d1f680c.txt",
-   "chars": 6317
   },
   {
    "id": "3903e997",
@@ -17237,20 +17294,6 @@
    "contexto": "Relación de opositores/aula · Primer ejercicio · Listado definitivo de admitidos y excluidos",
    "txt": "corpus/madrid/sin_materia/2022_nd_examen_f8658ee7.txt",
    "chars": 3391
-  },
-  {
-   "id": "2329fee3",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2022,
-   "conv": "nd",
-   "tipo": "examen",
-   "url": "https://www.ucm.es/file/resolucion-rector-puestos-a-ofertar-a2-admon-report",
-   "pagina": "https://www.ucm.es/escala-gestion-universitaria-pi-2021",
-   "enlace": "Resolución de 25 de febrero de 2022, de la Universidad Complutense de Madrid, por la que se aprueba la relación de puestos a ofertar a los aspirantes que han su",
-   "contexto": "Nombramiento de Funcionarios de la Escala de Gestión Universitaria · Aspirantes que han superado el proceso selectivo · Resolución de 25 de febrero de 2022, de la Universidad Complutense de Madrid, por la que se aprueba la relación de puest",
-   "txt": "corpus/madrid/sin_materia/2022_nd_examen_2329fee3.txt",
-   "chars": 6813
   },
   {
    "id": "f27cbede",
@@ -17519,20 +17562,6 @@
    "chars": 5196
   },
   {
-   "id": "6e492603",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2023,
-   "conv": "ext",
-   "tipo": "criterios",
-   "url": "https://uc3m.es/pruebasacceso/media/pruebasacceso/doc/archivo/doc_orden-pjc-804-2025-23-julio/orden-pjc_804_2025-23-de-julio-criterios-generales-adaptacion-de-medios-y-tiempos.pdf",
-   "pagina": "https://uc3m.es/pruebasacceso/adaptaciones-evau",
-   "enlace": "Orden PJC 804/2025, de 23 julio Criterios generales Adaptación de Medios y Tiempos y otros ajustes razonables",
-   "contexto": "Buscar en: · Adaptaciones en la PAU · del 1 de diciembre de 2025 al 20 de enero de 2026.",
-   "txt": "corpus/madrid/sin_materia/2023_ext_criterios_6e492603.txt",
-   "chars": 49845
-  },
-  {
    "id": "2a194e32",
    "ccaa": "madrid",
    "materia": null,
@@ -17799,6 +17828,132 @@
    "chars": 2035
   },
   {
+   "id": "7fc48aab",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2023,
+   "conv": "ext",
+   "tipo": "examen",
+   "url": "https://bouc.ucm.es/pdf/5018.pdf",
+   "pagina": "https://www.ucm.es/escala-tecnica-de-gestion-a1-2023",
+   "enlace": "BOUC",
+   "contexto": "Universidad Complutense de Madrid · Escala Técnica de Gestión A1 2023 · Convocatoria",
+   "txt": "corpus/madrid/sin_materia/2023_nd_examen_7fc48aab.txt",
+   "chars": 80241
+  },
+  {
+   "id": "c7069ae7",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2023,
+   "conv": "ext",
+   "tipo": "examen",
+   "url": "https://bouc.ucm.es/pdf/5056.pdf",
+   "pagina": "https://www.ucm.es/convocatoria-diciembre-2023-area-biblioteca",
+   "enlace": "Convocatoria del concurso general de méritos (área de biblioteca)",
+   "contexto": "Convocatoria diciembre 2023 (Puestos Área de Biblioteca) · Resolución de 14 de diciembre de 2023 · CONVOCATORIA",
+   "txt": "corpus/madrid/sin_materia/2023_nd_examen_c7069ae7.txt",
+   "chars": 55327
+  },
+  {
+   "id": "ab63df04",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2023,
+   "conv": "ext",
+   "tipo": "examen",
+   "url": "https://bouc.ucm.es/pdf/5055.pdf",
+   "pagina": "https://www.ucm.es/convocatoria-diciembre-2023-area-admon",
+   "enlace": "Convocatoria del concurso general de méritos (área de administración)",
+   "contexto": "CONVOCATORIA · NOTA ACLARATORIA: · Convocatoria del concurso general de méritos (área de administración) .",
+   "txt": "corpus/madrid/sin_materia/2023_nd_examen_ab63df04.txt",
+   "chars": 180623
+  },
+  {
+   "id": "c69ffd7d",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2023,
+   "conv": "ext",
+   "tipo": "examen",
+   "url": "https://bouc.ucm.es/pdf/5000.pdf",
+   "pagina": "https://www.ucm.es/libre-designacion-area-de-administracion-y",
+   "enlace": "BOUC",
+   "contexto": "Libre Designación Área de Administración y Biblioteca 2023 · Convocatoria · Adjudicación",
+   "txt": "corpus/madrid/sin_materia/2023_nd_examen_c69ffd7d.txt",
+   "chars": 0
+  },
+  {
+   "id": "fcb700ce",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2023,
+   "conv": "ext",
+   "tipo": "examen",
+   "url": "https://www.ucm.es/file/acuerdo-plantilla-definitiva-ejercicio-a1-promocion-signed?ver",
+   "pagina": "https://www.ucm.es/escala-tecnica-de-gestion-a1-2023",
+   "enlace": "Plantilla definitiva de respuestas correctas",
+   "contexto": "Fase de oposición · Segundo ejercicio · Primer ejercicio",
+   "txt": "corpus/madrid/sin_materia/2023_nd_examen_fcb700ce.txt",
+   "chars": 3881
+  },
+  {
+   "id": "384c8902",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2023,
+   "conv": "ext",
+   "tipo": "examen",
+   "url": "https://www.ucm.es/file/plantilla-primer-ejercicio-a1-tg-pi?ver",
+   "pagina": "https://www.ucm.es/escala-tecnica-de-gestion-a1-2023",
+   "enlace": "Plantilla de respuestas correctas",
+   "contexto": "Fase de oposición · Segundo ejercicio · Primer ejercicio",
+   "txt": "corpus/madrid/sin_materia/2023_nd_examen_384c8902.txt",
+   "chars": 2914
+  },
+  {
+   "id": "12295485",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2023,
+   "conv": "ext",
+   "tipo": "examen",
+   "url": "https://www.ucm.es/file/acuerdo-plantilla-de-respuestas-definitiva-supuestos-2o-examen-c2?ver",
+   "pagina": "https://www.ucm.es/escala-auxiliar-administrativa-2022",
+   "enlace": "Acuerdo de 17 de mayo de 2023 del Tribunal calificador del proceso selectivo para ingreso, por el sistema de acceso libre, en la Escala Auxiliar Administrativa ",
+   "contexto": "Nombramiento de funcionarios de carrera · Aspirantes que han superado el proceso selectivo · Segundo ejercicio",
+   "txt": "corpus/madrid/sin_materia/2023_nd_examen_12295485.txt",
+   "chars": 5136
+  },
+  {
+   "id": "392bfb17",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2023,
+   "conv": "ext",
+   "tipo": "examen",
+   "url": "https://www.ucm.es/file/acuerdo-plantilla-definitiva-c2-libre-con-respuestas-para-publicar?ver",
+   "pagina": "https://www.ucm.es/escala-auxiliar-administrativa-2022",
+   "enlace": "Acuerdo de 23 de marzo de 2023 del Tribunal calificador del proceso selectivo para ingreso, por el sistema de acceso libre, en la Escala Auxiliar Administrativa",
+   "contexto": "Relación de opositores por aula · Adaptaciones concedidas · Primer ejercicio",
+   "txt": "corpus/madrid/sin_materia/2023_nd_examen_392bfb17.txt",
+   "chars": 5322
+  },
+  {
+   "id": "0417fb76",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2023,
+   "conv": "ext",
+   "tipo": "examen",
+   "url": "https://www.ucm.es/file/res-plantilla-definitiva-13-de-marzo_signed?ver",
+   "pagina": "https://www.ucm.es/escala-auxiliares-de-biblioteca-2022",
+   "enlace": "Acuerdo de 13 de marzo de 2023 del Tribunal calificador del proceso selectivo para ingreso, por el sistema de acceso libre en la Escala de Auxiliares de Bibliot",
+   "contexto": "Relación de opositores por aula · Adaptaciones concedidas · Primer ejercicio",
+   "txt": "corpus/madrid/sin_materia/2023_nd_examen_0417fb76.txt",
+   "chars": 4664
+  },
+  {
    "id": "cd1148c2",
    "ccaa": "madrid",
    "materia": null,
@@ -17897,32 +18052,18 @@
    "chars": 3539
   },
   {
-   "id": "7fc48aab",
+   "id": "2925bd41",
    "ccaa": "madrid",
    "materia": null,
    "anio": 2023,
    "conv": "modelo",
-   "tipo": "examen",
-   "url": "https://bouc.ucm.es/pdf/5018.pdf",
-   "pagina": "https://www.ucm.es/escala-tecnica-de-gestion-a1-2023",
-   "enlace": "BOUC",
-   "contexto": "Universidad Complutense de Madrid · Escala Técnica de Gestión A1 2023 · Convocatoria",
-   "txt": "corpus/madrid/sin_materia/2023_nd_examen_7fc48aab.txt",
-   "chars": 80241
-  },
-  {
-   "id": "c7069ae7",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2023,
-   "conv": "modelo",
-   "tipo": "examen",
-   "url": "https://bouc.ucm.es/pdf/5056.pdf",
-   "pagina": "https://www.ucm.es/convocatoria-diciembre-2023-area-biblioteca",
-   "enlace": "Convocatoria del concurso general de méritos (área de biblioteca)",
-   "contexto": "Convocatoria diciembre 2023 (Puestos Área de Biblioteca) · Resolución de 14 de diciembre de 2023 · CONVOCATORIA",
-   "txt": "corpus/madrid/sin_materia/2023_nd_examen_c7069ae7.txt",
-   "chars": 55327
+   "tipo": "criterios",
+   "url": "https://www.ucm.es/file/correccion-de-errores-1200?ver",
+   "pagina": "https://www.ucm.es/escala-auxiliar-administrativa-c2-concurso",
+   "enlace": "Resolución de 23 de octubre de 2023, del Tribunal Calificador, por la que se corrige error en la Resolución de 19 de octubre de 2023, por la que se publica la v",
+   "contexto": "Nombramiento de funcionarios de carrera · Aspirantes que han superado el proceso selectivo · Fase de concurso",
+   "txt": "corpus/madrid/sin_materia/2023_nd_criterios_2925bd41.txt",
+   "chars": 2482
   },
   {
    "id": "b0560437",
@@ -17937,20 +18078,6 @@
    "contexto": "Listados definitivos admitidos y excluidos · Tribunal calificador · Listados provisionales admitidos y excluidos",
    "txt": "corpus/madrid/sin_materia/2023_nd_examen_b0560437.txt",
    "chars": 2550
-  },
-  {
-   "id": "ab63df04",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2023,
-   "conv": "modelo",
-   "tipo": "examen",
-   "url": "https://bouc.ucm.es/pdf/5055.pdf",
-   "pagina": "https://www.ucm.es/convocatoria-diciembre-2023-area-admon",
-   "enlace": "Convocatoria del concurso general de méritos (área de administración)",
-   "contexto": "CONVOCATORIA · NOTA ACLARATORIA: · Convocatoria del concurso general de méritos (área de administración) .",
-   "txt": "corpus/madrid/sin_materia/2023_nd_examen_ab63df04.txt",
-   "chars": 180623
   },
   {
    "id": "e7385aed",
@@ -18135,18 +18262,32 @@
    "chars": 5420
   },
   {
-   "id": "2925bd41",
+   "id": "69ff2abb",
    "ccaa": "madrid",
    "materia": null,
    "anio": 2023,
-   "conv": "nd",
-   "tipo": "criterios",
-   "url": "https://www.ucm.es/file/correccion-de-errores-1200?ver",
-   "pagina": "https://www.ucm.es/escala-auxiliar-administrativa-c2-concurso",
-   "enlace": "Resolución de 23 de octubre de 2023, del Tribunal Calificador, por la que se corrige error en la Resolución de 19 de octubre de 2023, por la que se publica la v",
-   "contexto": "Nombramiento de funcionarios de carrera · Aspirantes que han superado el proceso selectivo · Fase de concurso",
-   "txt": "corpus/madrid/sin_materia/2023_nd_criterios_2925bd41.txt",
-   "chars": 2482
+   "conv": "modelo",
+   "tipo": "examen",
+   "url": "https://www.ucm.es/file/resolucion-rector-puestos-a-ofertar.report-1?ver",
+   "pagina": "https://www.ucm.es/escala-administrativa-c1-res-28-02-2022",
+   "enlace": "Resolución de 23 de marzo de 2023, de la Universidad Complutense de Madrid, por la que se aprueba la relación de puestos a ofertar a los aspirantes que han supe",
+   "contexto": "Aspirantes que han superado el proceso selectivo · Nota informativa · Nombramiento de Funcionarios de carrera",
+   "txt": "corpus/madrid/sin_materia/2023_nd_examen_69ff2abb.txt",
+   "chars": 5151
+  },
+  {
+   "id": "0dc2154a",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2023,
+   "conv": "modelo",
+   "tipo": "examen",
+   "url": "https://www.ucm.es/file/resolucion-rector-puestos-a-ofertar-1-.report?ver",
+   "pagina": "https://www.ucm.es/escala-administrativa-2021-libre",
+   "enlace": "Resolución de 13 de enero de 2023, de la Universidad Complutense de Madrid, por la que se aprueba la relación de puestos a ofertar a los aspirantes que han supe",
+   "contexto": "Nota informativa · Nombramiento de Funcionarios de carrera en la Escala Administrativa · Aspirantes que han superado el proceso selectivo",
+   "txt": "corpus/madrid/sin_materia/2023_nd_examen_0dc2154a.txt",
+   "chars": 5205
   },
   {
    "id": "5a53d381",
@@ -18219,34 +18360,6 @@
    "chars": 19306
   },
   {
-   "id": "c69ffd7d",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2023,
-   "conv": "nd",
-   "tipo": "examen",
-   "url": "https://bouc.ucm.es/pdf/5000.pdf",
-   "pagina": "https://www.ucm.es/libre-designacion-area-de-administracion-y",
-   "enlace": "BOUC",
-   "contexto": "Libre Designación Área de Administración y Biblioteca 2023 · Convocatoria · Adjudicación",
-   "txt": "corpus/madrid/sin_materia/2023_nd_examen_c69ffd7d.txt",
-   "chars": 0
-  },
-  {
-   "id": "fcb700ce",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2023,
-   "conv": "nd",
-   "tipo": "examen",
-   "url": "https://www.ucm.es/file/acuerdo-plantilla-definitiva-ejercicio-a1-promocion-signed?ver",
-   "pagina": "https://www.ucm.es/escala-tecnica-de-gestion-a1-2023",
-   "enlace": "Plantilla definitiva de respuestas correctas",
-   "contexto": "Fase de oposición · Segundo ejercicio · Primer ejercicio",
-   "txt": "corpus/madrid/sin_materia/2023_nd_examen_fcb700ce.txt",
-   "chars": 3881
-  },
-  {
    "id": "fe99143b",
    "ccaa": "madrid",
    "materia": null,
@@ -18259,34 +18372,6 @@
    "contexto": "Fase de oposición · Segundo ejercicio · Primer ejercicio",
    "txt": "corpus/madrid/sin_materia/2023_nd_examen_fe99143b.txt",
    "chars": 9232
-  },
-  {
-   "id": "384c8902",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2023,
-   "conv": "nd",
-   "tipo": "examen",
-   "url": "https://www.ucm.es/file/plantilla-primer-ejercicio-a1-tg-pi?ver",
-   "pagina": "https://www.ucm.es/escala-tecnica-de-gestion-a1-2023",
-   "enlace": "Plantilla de respuestas correctas",
-   "contexto": "Fase de oposición · Segundo ejercicio · Primer ejercicio",
-   "txt": "corpus/madrid/sin_materia/2023_nd_examen_384c8902.txt",
-   "chars": 2914
-  },
-  {
-   "id": "12295485",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2023,
-   "conv": "nd",
-   "tipo": "examen",
-   "url": "https://www.ucm.es/file/acuerdo-plantilla-de-respuestas-definitiva-supuestos-2o-examen-c2?ver",
-   "pagina": "https://www.ucm.es/escala-auxiliar-administrativa-2022",
-   "enlace": "Acuerdo de 17 de mayo de 2023 del Tribunal calificador del proceso selectivo para ingreso, por el sistema de acceso libre, en la Escala Auxiliar Administrativa ",
-   "contexto": "Nombramiento de funcionarios de carrera · Aspirantes que han superado el proceso selectivo · Segundo ejercicio",
-   "txt": "corpus/madrid/sin_materia/2023_nd_examen_12295485.txt",
-   "chars": 5136
   },
   {
    "id": "226611bc",
@@ -18329,20 +18414,6 @@
    "contexto": "Nota aclaratoria · Relación de opositores por aula · Adaptaciones concedidas",
    "txt": "corpus/madrid/sin_materia/2023_nd_examen_9053d951.txt",
    "chars": 2242
-  },
-  {
-   "id": "392bfb17",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2023,
-   "conv": "nd",
-   "tipo": "examen",
-   "url": "https://www.ucm.es/file/acuerdo-plantilla-definitiva-c2-libre-con-respuestas-para-publicar?ver",
-   "pagina": "https://www.ucm.es/escala-auxiliar-administrativa-2022",
-   "enlace": "Acuerdo de 23 de marzo de 2023 del Tribunal calificador del proceso selectivo para ingreso, por el sistema de acceso libre, en la Escala Auxiliar Administrativa",
-   "contexto": "Relación de opositores por aula · Adaptaciones concedidas · Primer ejercicio",
-   "txt": "corpus/madrid/sin_materia/2023_nd_examen_392bfb17.txt",
-   "chars": 5322
   },
   {
    "id": "6922b2f0",
@@ -18443,20 +18514,6 @@
    "chars": 1409
   },
   {
-   "id": "0417fb76",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2023,
-   "conv": "nd",
-   "tipo": "examen",
-   "url": "https://www.ucm.es/file/res-plantilla-definitiva-13-de-marzo_signed?ver",
-   "pagina": "https://www.ucm.es/escala-auxiliares-de-biblioteca-2022",
-   "enlace": "Acuerdo de 13 de marzo de 2023 del Tribunal calificador del proceso selectivo para ingreso, por el sistema de acceso libre en la Escala de Auxiliares de Bibliot",
-   "contexto": "Relación de opositores por aula · Adaptaciones concedidas · Primer ejercicio",
-   "txt": "corpus/madrid/sin_materia/2023_nd_examen_0417fb76.txt",
-   "chars": 4664
-  },
-  {
    "id": "9fb5c43c",
    "ccaa": "madrid",
    "materia": null,
@@ -18513,20 +18570,6 @@
    "chars": 3977
   },
   {
-   "id": "69ff2abb",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2023,
-   "conv": "nd",
-   "tipo": "examen",
-   "url": "https://www.ucm.es/file/resolucion-rector-puestos-a-ofertar.report-1?ver",
-   "pagina": "https://www.ucm.es/escala-administrativa-c1-res-28-02-2022",
-   "enlace": "Resolución de 23 de marzo de 2023, de la Universidad Complutense de Madrid, por la que se aprueba la relación de puestos a ofertar a los aspirantes que han supe",
-   "contexto": "Aspirantes que han superado el proceso selectivo · Nota informativa · Nombramiento de Funcionarios de carrera",
-   "txt": "corpus/madrid/sin_materia/2023_nd_examen_69ff2abb.txt",
-   "chars": 5151
-  },
-  {
    "id": "83732624",
    "ccaa": "madrid",
    "materia": null,
@@ -18553,20 +18596,6 @@
    "contexto": "Aspirantes que han superado el proceso selectivo · Nota informativa · Nombramiento de Funcionarios de carrera",
    "txt": "corpus/madrid/sin_materia/2023_nd_examen_90498ce9.txt",
    "chars": 6170
-  },
-  {
-   "id": "0dc2154a",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2023,
-   "conv": "nd",
-   "tipo": "examen",
-   "url": "https://www.ucm.es/file/resolucion-rector-puestos-a-ofertar-1-.report?ver",
-   "pagina": "https://www.ucm.es/escala-administrativa-2021-libre",
-   "enlace": "Resolución de 13 de enero de 2023, de la Universidad Complutense de Madrid, por la que se aprueba la relación de puestos a ofertar a los aspirantes que han supe",
-   "contexto": "Nota informativa · Nombramiento de Funcionarios de carrera en la Escala Administrativa · Aspirantes que han superado el proceso selectivo",
-   "txt": "corpus/madrid/sin_materia/2023_nd_examen_0dc2154a.txt",
-   "chars": 5205
   },
   {
    "id": "c9efd632",
@@ -18639,76 +18668,6 @@
    "chars": 5911
   },
   {
-   "id": "34ba3315",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2024,
-   "conv": "ext",
-   "tipo": "criterios",
-   "url": "https://www.ucm.es/file/resolucion-nombramiento-tribunal-a1-tg-2024-pi-report?ver",
-   "pagina": "https://www.ucm.es/escala-tecnica-de-gestion-a1-2024",
-   "enlace": "Resolución de 14 de julio de 2026, de la Universidad Complutense de Madrid, por la que se nombra el Tribunal Calificador del proceso selectivo para ingreso, por",
-   "contexto": "Convocatoria · Listado definitivo de admitidos y excluidos · Tribunal calificador",
-   "txt": "corpus/madrid/sin_materia/2024_ext_criterios_34ba3315.txt",
-   "chars": 6407
-  },
-  {
-   "id": "1c432ab3",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2024,
-   "conv": "ext",
-   "tipo": "criterios",
-   "url": "https://www.ucm.es/file/resolucion-nombramiento-tribunal-a2-gestion-2024-pi-report-1?ver",
-   "pagina": "https://www.ucm.es/escala-de-gestion-universitaria-a2-2024",
-   "enlace": "Resolución de 14 de julio de 2026, de la Universidad Complutense de Madrid, por la que se nombra el Tribunal Calificador del proceso selectivo para ingreso, por",
-   "contexto": "Adaptaciones concedidas · Listados definitivos de admitidos y excluidos · Tribunal Calificador",
-   "txt": "corpus/madrid/sin_materia/2024_ext_criterios_1c432ab3.txt",
-   "chars": 6336
-  },
-  {
-   "id": "6a5eb15c",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2024,
-   "conv": "ext",
-   "tipo": "criterios",
-   "url": "https://www.ucm.es/file/resolucion-nombramiento-tribunal-c1-administrativa-2024-pi-report?ver",
-   "pagina": "https://www.ucm.es/escala-administrativa-c1-2024",
-   "enlace": "Resolución de 14 de julio de 2026, de la Universidad Complutense de Madrid, por la que se nombra el Tribunal Calificador del proceso selectivo para ingreso, por",
-   "contexto": "Adaptaciones concedidas · Listados definitivos de admitidos y excluidos · Tribunal calificador",
-   "txt": "corpus/madrid/sin_materia/2024_ext_criterios_6a5eb15c.txt",
-   "chars": 6385
-  },
-  {
-   "id": "46863a01",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2024,
-   "conv": "ext",
-   "tipo": "criterios",
-   "url": "https://www.ucm.es/file/resolucion-nombramiento-tribunal-c1-biblioteca-2024-pi-report?ver",
-   "pagina": "https://www.ucm.es/escala-tecnica-auxiliar-de-biblioteca-2024",
-   "enlace": "Resolución de 14 de julio de 2026, de la Universidad Complutense de Madrid, por la que se nombra el Tribunal Calificador del proceso selectivo para ingreso, por",
-   "contexto": "Ejercicio de la fase de oposición · Listados definitivos de admitidos y excluidos · Tribunal calificador",
-   "txt": "corpus/madrid/sin_materia/2024_ext_criterios_46863a01.txt",
-   "chars": 7321
-  },
-  {
-   "id": "9e53a504",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2024,
-   "conv": "ext",
-   "tipo": "criterios",
-   "url": "https://www.ucm.es/file/resolucion-nombramiento-tribunal-a2-gestion-2024-libre-report?ver",
-   "pagina": "https://www.ucm.es/escala-de-gestion-universitaria-a2-libre-2024",
-   "enlace": "Resolución de 14 de julio de 2026, de la Universidad Complutense de Madrid, por la que se nombra el Tribunal Calificador del proceso selectivo para ingreso, por",
-   "contexto": "Adaptaciones concedidas · Listados definitivos de admitidos y excluidos · Tribunal Calificador",
-   "txt": "corpus/madrid/sin_materia/2024_ext_criterios_9e53a504.txt",
-   "chars": 6342
-  },
-  {
    "id": "105a5df0",
    "ccaa": "madrid",
    "materia": null,
@@ -18776,7 +18735,7 @@
    "enlace": "Acuerdo de 16 de septiembre de 2024 de la Comisión de Valoración por la que se publica la valoración definitiva del concurso general de méritos para la provisió",
    "contexto": "Convocatoria del concurso general de méritos (área de administración) . · Resolución concurso · Valoración definitiva de méritos",
    "txt": "corpus/madrid/sin_materia/2024_ext_criterios_b702d2df.txt",
-   "chars": 0
+   "chars": 2341
   },
   {
    "id": "3e27de43",
@@ -18790,7 +18749,7 @@
    "enlace": "Acuerdo de 12 de septiembre de 2024 de la Comisión de Valoración por la que se publica la valoración definitiva del concurso general de méritos para la provisió",
    "contexto": "CONVOCATORIA · Resolución concurso · Valoración definitiva de méritos",
    "txt": "corpus/madrid/sin_materia/2024_ext_criterios_3e27de43.txt",
-   "chars": 0
+   "chars": 2338
   },
   {
    "id": "09e3afa9",
@@ -18802,7 +18761,7 @@
    "url": "https://bouc.ucm.es//pdf/6195.pdf",
    "pagina": "https://www.ucm.es/escala-tecnica-de-gestion-a1-2024",
    "enlace": "BOUC",
-   "contexto": "Escala Técnica de Gestión A1 2024 · Convocatoria · Listado definitivo de admitidos y excluidos",
+   "contexto": "Fase de Oposición · Primer Ejercicio · Listado definitivo de admitidos y excluidos",
    "txt": "corpus/madrid/sin_materia/2024_nd_examen_09e3afa9.txt",
    "chars": 3169
   },
@@ -18933,25 +18892,11 @@
    "chars": 6754
   },
   {
-   "id": "121fe10f",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2024,
-   "conv": "modelo",
-   "tipo": "criterios",
-   "url": "https://www.ucm.es/file/cetassep?ver",
-   "pagina": "https://www.ucm.es/convocatoria-alumnos",
-   "enlace": "Corrección de errores (17-12-2024)",
-   "contexto": "CERRADA · Convocatoria del Programa (TASSEP) “Trans-Atlantic Science Student Exchange Program” para estudiantes de ciencias curso 2025/26 · Del 4 al 18 de diciembe de 2024",
-   "txt": "corpus/madrid/sin_materia/2024_nd_criterios_121fe10f.txt",
-   "chars": 1948
-  },
-  {
    "id": "1d24d5f5",
    "ccaa": "madrid",
    "materia": null,
    "anio": 2024,
-   "conv": "modelo",
+   "conv": "ext",
    "tipo": "examen",
    "url": "https://bouc.ucm.es/pdf/5465.pdf",
    "pagina": "https://www.ucm.es/escala-tecnica-de-gestion-a1-2024",
@@ -18965,7 +18910,7 @@
    "ccaa": "madrid",
    "materia": null,
    "anio": 2024,
-   "conv": "modelo",
+   "conv": "ext",
    "tipo": "examen",
    "url": "https://bouc.ucm.es/pdf/5467.pdf",
    "pagina": "https://www.ucm.es/escala-de-gestion-universitaria-a2-2024",
@@ -18979,7 +18924,7 @@
    "ccaa": "madrid",
    "materia": null,
    "anio": 2024,
-   "conv": "modelo",
+   "conv": "ext",
    "tipo": "examen",
    "url": "https://bouc.ucm.es/pdf/5469.pdf",
    "pagina": "https://www.ucm.es/escala-administrativa-c1-2024",
@@ -18993,7 +18938,7 @@
    "ccaa": "madrid",
    "materia": null,
    "anio": 2024,
-   "conv": "modelo",
+   "conv": "ext",
    "tipo": "examen",
    "url": "https://bouc.ucm.es/pdf/5470.pdf",
    "pagina": "https://www.ucm.es/escala-tecnica-auxiliar-de-biblioteca-2024",
@@ -19007,7 +18952,7 @@
    "ccaa": "madrid",
    "materia": null,
    "anio": 2024,
-   "conv": "modelo",
+   "conv": "ext",
    "tipo": "examen",
    "url": "https://bouc.ucm.es/pdf/5430.pdf",
    "pagina": "https://www.ucm.es/escala-de-gestion-universitaria-a2-libre-2024",
@@ -19015,6 +18960,62 @@
    "contexto": "Universidad Complutense de Madrid · Escala de Gestión Universitaria A2 libre 2024 · Convocatoria",
    "txt": "corpus/madrid/sin_materia/2024_nd_examen_6467a259.txt",
    "chars": 73953
+  },
+  {
+   "id": "f7ecc200",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2024,
+   "conv": "ext",
+   "tipo": "examen",
+   "url": "https://www.ucm.es/file/plantilla-ejercicio-a2-admon-promocion-interna-con-res?ver",
+   "pagina": "https://www.ucm.es/escala-de-gestion-universitaria-a2-2024",
+   "enlace": "Plantilla de respuestas correctas",
+   "contexto": "Convocatoria · Fase de Oposición · Primer Ejercicio",
+   "txt": "corpus/madrid/sin_materia/2024_nd_examen_f7ecc200.txt",
+   "chars": 3544
+  },
+  {
+   "id": "dec1c00e",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2024,
+   "conv": "ext",
+   "tipo": "examen",
+   "url": "https://www.ucm.es/file/plantilla-ejercicio-c1-admon-promocion-interna?ver",
+   "pagina": "https://www.ucm.es/escala-administrativa-c1-2024",
+   "enlace": "Plantilla de respuestas correctas",
+   "contexto": "Convocatoria · Fase de Oposición · Ejercicio de la Fase de Oposición",
+   "txt": "corpus/madrid/sin_materia/2024_nd_examen_dec1c00e.txt",
+   "chars": 3535
+  },
+  {
+   "id": "07172c94",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2024,
+   "conv": "ext",
+   "tipo": "examen",
+   "url": "https://www.ucm.es/file/plantilla-ejercicio-c1-biblioteca-pi-1?ver",
+   "pagina": "https://www.ucm.es/escala-tecnica-auxiliar-de-biblioteca-2024",
+   "enlace": "Plantilla de respuestas correctas",
+   "contexto": "Escala Técnica Auxiliar de Biblioteca 2024 · Convocatoria · Ejercicio de la fase de oposición",
+   "txt": "corpus/madrid/sin_materia/2024_nd_examen_07172c94.txt",
+   "chars": 3551
+  },
+  {
+   "id": "121fe10f",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2024,
+   "conv": "modelo",
+   "tipo": "criterios",
+   "url": "https://www.ucm.es/file/cetassep?ver",
+   "pagina": "https://www.ucm.es/convocatoria-alumnos",
+   "enlace": "Corrección de errores (17-12-2024)",
+   "contexto": "CERRADA · Convocatoria del Programa (TASSEP) “Trans-Atlantic Science Student Exchange Program” para estudiantes de ciencias curso 2025/26 · Del 4 al 18 de diciembe de 2024",
+   "txt": "corpus/madrid/sin_materia/2024_nd_criterios_121fe10f.txt",
+   "chars": 1948
   },
   {
    "id": "7a5ebe63",
@@ -19227,6 +19228,48 @@
    "chars": 5293
   },
   {
+   "id": "3b4a5f1d",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2024,
+   "conv": "modelo",
+   "tipo": "examen",
+   "url": "https://www.ucm.es/data/cont/docs/3-2024-09-09-SolicitudInstanciaGeneral_formulario.pdf",
+   "pagina": "https://www.ucm.es/vrit/modelos-impresos-certificados-de-investigacion",
+   "enlace": "Formularo de instancia general",
+   "contexto": "Impreso para el reconocimiento de capacitación para el manejo de animales: · CEI · Impresos genéricos",
+   "txt": "corpus/madrid/sin_materia/2024_nd_examen_3b4a5f1d.txt",
+   "chars": 1417
+  },
+  {
+   "id": "855feadb",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2024,
+   "conv": "modelo",
+   "tipo": "examen",
+   "url": "https://www.ucm.es/file/resolucion-lista-de-espera-1203-report?ver",
+   "pagina": "https://www.ucm.es/escala-auxiliar-administrativa-c2-concurso-oposicion",
+   "enlace": "Resolución de 14 de octubre de 2024, de la Universidad Complutense de Madrid, por la que se aprueba y publica la lista de espera para el nombramiento de funcion",
+   "contexto": "Escala Auxiliar Administrativa C2 (concurso-oposición) · CONVOCATORIA · Lista de espera",
+   "txt": "corpus/madrid/sin_materia/2024_nd_examen_855feadb.txt",
+   "chars": 6211
+  },
+  {
+   "id": "da61d915",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2024,
+   "conv": "modelo",
+   "tipo": "examen",
+   "url": "https://www.ucm.es/file/resolucion-lista-de-espera-1204-report?ver",
+   "pagina": "https://www.ucm.es/escala-auxiliares-de-biblioteca-c2-concurso-oposicion",
+   "enlace": "Resolución de 14 de octubre de 2024, de la Universidad Complutense de Madrid, por la que se aprueba y publica la lista de espera para el nombramiento de funcion",
+   "contexto": "Escala Auxiliares de Biblioteca C2 (concurso-oposición) · CONVOCATORIA · Lista de espera",
+   "txt": "corpus/madrid/sin_materia/2024_nd_examen_da61d915.txt",
+   "chars": 6216
+  },
+  {
    "id": "7db415ec",
    "ccaa": "madrid",
    "materia": null,
@@ -19311,48 +19354,6 @@
    "chars": 4264
   },
   {
-   "id": "f596e5ad",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2024,
-   "conv": "nd",
-   "tipo": "criterios",
-   "url": "https://www.ucm.es/file/resolucion-adm-y-exc-provisionales-1878-report?ver",
-   "pagina": "https://www.ucm.es/convocatoria-diciembre-2023-area-admon",
-   "enlace": "Resolución de 26 de febrero de 2024 de la Universidad Complutense de Madrid, por la que se publican las listas provisionales de aspirantes admitidos y excluidos",
-   "contexto": "CALIFICACIONES PRUEBA DE IDIOMA · CONVOCATORIA · Publicación listados provisionales de admitidos y excluidos",
-   "txt": "corpus/madrid/sin_materia/2024_nd_criterios_f596e5ad.txt",
-   "chars": 3076
-  },
-  {
-   "id": "edddd7ea",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2024,
-   "conv": "nd",
-   "tipo": "criterios",
-   "url": "https://www.ucm.es/file/resolucion-adm-y-exc-provisionales-1879-report?ver",
-   "pagina": "https://www.ucm.es/convocatoria-diciembre-2023-area-biblioteca",
-   "enlace": "Resolución de 26 de febrero de 2024 de la Universidad Complutense de Madrid, por la que se publican las listas provisionales de aspirantes admitidos y excluidos",
-   "contexto": "ANEXO II Admitidos · ANEXO III Excluidos · Publicación listados provisionales de admitidos y excluidos",
-   "txt": "corpus/madrid/sin_materia/2024_nd_criterios_edddd7ea.txt",
-   "chars": 3068
-  },
-  {
-   "id": "3b4a5f1d",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2024,
-   "conv": "nd",
-   "tipo": "examen",
-   "url": "https://www.ucm.es/data/cont/docs/3-2024-09-09-SolicitudInstanciaGeneral_formulario.pdf",
-   "pagina": "https://www.ucm.es/vrit/modelos-impresos-certificados-de-investigacion",
-   "enlace": "Formularo de instancia general",
-   "contexto": "Impreso para el reconocimiento de capacitación para el manejo de animales: · CEI · Impresos genéricos",
-   "txt": "corpus/madrid/sin_materia/2024_nd_examen_3b4a5f1d.txt",
-   "chars": 1417
-  },
-  {
    "id": "05539701",
    "ccaa": "madrid",
    "materia": null,
@@ -19365,48 +19366,6 @@
    "contexto": "Universidad Complutense de Madrid · Libre Designación Área de Administración 2024 · Convocatoria",
    "txt": "corpus/madrid/sin_materia/2024_nd_examen_05539701.txt",
    "chars": 17962
-  },
-  {
-   "id": "f7ecc200",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2024,
-   "conv": "nd",
-   "tipo": "examen",
-   "url": "https://www.ucm.es/file/plantilla-ejercicio-a2-admon-promocion-interna-con-res?ver",
-   "pagina": "https://www.ucm.es/escala-de-gestion-universitaria-a2-2024",
-   "enlace": "Plantilla de respuestas correctas",
-   "contexto": "Escala de Gestión Universitaria A2 2024 · Convocatoria · Fase de Oposición",
-   "txt": "corpus/madrid/sin_materia/2024_nd_examen_f7ecc200.txt",
-   "chars": 3544
-  },
-  {
-   "id": "dec1c00e",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2024,
-   "conv": "nd",
-   "tipo": "examen",
-   "url": "https://www.ucm.es/file/plantilla-ejercicio-c1-admon-promocion-interna?ver",
-   "pagina": "https://www.ucm.es/escala-administrativa-c1-2024",
-   "enlace": "Plantilla de respuestas correctas",
-   "contexto": "Convocatoria · Fase de Oposición · Ejercicio de la Fase de Oposición",
-   "txt": "corpus/madrid/sin_materia/2024_nd_examen_dec1c00e.txt",
-   "chars": 3535
-  },
-  {
-   "id": "07172c94",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2024,
-   "conv": "nd",
-   "tipo": "examen",
-   "url": "https://www.ucm.es/file/plantilla-ejercicio-c1-biblioteca-pi-1?ver",
-   "pagina": "https://www.ucm.es/escala-tecnica-auxiliar-de-biblioteca-2024",
-   "enlace": "Plantilla de respuestas correctas",
-   "contexto": "Escala Técnica Auxiliar de Biblioteca 2024 · Convocatoria · Ejercicio de la fase de oposición",
-   "txt": "corpus/madrid/sin_materia/2024_nd_examen_07172c94.txt",
-   "chars": 3551
   },
   {
    "id": "4babb298",
@@ -19451,20 +19410,6 @@
    "chars": 758
   },
   {
-   "id": "855feadb",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2024,
-   "conv": "nd",
-   "tipo": "examen",
-   "url": "https://www.ucm.es/file/resolucion-lista-de-espera-1203-report?ver",
-   "pagina": "https://www.ucm.es/escala-auxiliar-administrativa-c2-concurso-oposicion",
-   "enlace": "Resolución de 14 de octubre de 2024, de la Universidad Complutense de Madrid, por la que se aprueba y publica la lista de espera para el nombramiento de funcion",
-   "contexto": "Escala Auxiliar Administrativa C2 (concurso-oposición) · CONVOCATORIA · Lista de espera",
-   "txt": "corpus/madrid/sin_materia/2024_nd_examen_855feadb.txt",
-   "chars": 6211
-  },
-  {
    "id": "b374c236",
    "ccaa": "madrid",
    "materia": null,
@@ -19505,20 +19450,6 @@
    "contexto": "Ejercicio de la Fase de Oposición · Relación de opositores por aula · Adaptaciones concedidas",
    "txt": "corpus/madrid/sin_materia/2024_nd_examen_9361fbaa.txt",
    "chars": 3306
-  },
-  {
-   "id": "da61d915",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2024,
-   "conv": "nd",
-   "tipo": "examen",
-   "url": "https://www.ucm.es/file/resolucion-lista-de-espera-1204-report?ver",
-   "pagina": "https://www.ucm.es/escala-auxiliares-de-biblioteca-c2-concurso-oposicion",
-   "enlace": "Resolución de 14 de octubre de 2024, de la Universidad Complutense de Madrid, por la que se aprueba y publica la lista de espera para el nombramiento de funcion",
-   "contexto": "Escala Auxiliares de Biblioteca C2 (concurso-oposición) · CONVOCATORIA · Lista de espera",
-   "txt": "corpus/madrid/sin_materia/2024_nd_examen_da61d915.txt",
-   "chars": 6216
   },
   {
    "id": "a9d175e3",
@@ -19619,6 +19550,34 @@
    "chars": 4082
   },
   {
+   "id": "f596e5ad",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2024,
+   "conv": "ord",
+   "tipo": "criterios",
+   "url": "https://www.ucm.es/file/resolucion-adm-y-exc-provisionales-1878-report?ver",
+   "pagina": "https://www.ucm.es/convocatoria-diciembre-2023-area-admon",
+   "enlace": "Resolución de 26 de febrero de 2024 de la Universidad Complutense de Madrid, por la que se publican las listas provisionales de aspirantes admitidos y excluidos",
+   "contexto": "CALIFICACIONES PRUEBA DE IDIOMA · CONVOCATORIA · Publicación listados provisionales de admitidos y excluidos",
+   "txt": "corpus/madrid/sin_materia/2024_nd_criterios_f596e5ad.txt",
+   "chars": 3076
+  },
+  {
+   "id": "edddd7ea",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2024,
+   "conv": "ord",
+   "tipo": "criterios",
+   "url": "https://www.ucm.es/file/resolucion-adm-y-exc-provisionales-1879-report?ver",
+   "pagina": "https://www.ucm.es/convocatoria-diciembre-2023-area-biblioteca",
+   "enlace": "Resolución de 26 de febrero de 2024 de la Universidad Complutense de Madrid, por la que se publican las listas provisionales de aspirantes admitidos y excluidos",
+   "contexto": "ANEXO II Admitidos · ANEXO III Excluidos · Publicación listados provisionales de admitidos y excluidos",
+   "txt": "corpus/madrid/sin_materia/2024_nd_criterios_edddd7ea.txt",
+   "chars": 3068
+  },
+  {
    "id": "83c9f8dd",
    "ccaa": "madrid",
    "materia": null,
@@ -19687,6 +19646,20 @@
    "contexto": "Resolución concurso · Valoración definitiva de méritos · Valoración provisional de méritos",
    "txt": "corpus/madrid/sin_materia/2024_ord_criterios_0b1a6804.txt",
    "chars": 2801
+  },
+  {
+   "id": "6e492603",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2025,
+   "conv": "ext",
+   "tipo": "criterios",
+   "url": "https://uc3m.es/pruebasacceso/media/pruebasacceso/doc/archivo/doc_orden-pjc-804-2025-23-julio/orden-pjc_804_2025-23-de-julio-criterios-generales-adaptacion-de-medios-y-tiempos.pdf",
+   "pagina": "https://uc3m.es/pruebasacceso/adaptaciones-evau",
+   "enlace": "Orden PJC 804/2025, de 23 julio Criterios generales Adaptación de Medios y Tiempos para Discapacidad",
+   "contexto": "Buscar en: · Adaptaciones en la PAU · del 1 de diciembre de 2026 al 15 de enero de 2027.",
+   "txt": "corpus/madrid/sin_materia/2023_ext_criterios_6e492603.txt",
+   "chars": 49845
   },
   {
    "id": "d99f4c4c",
@@ -19801,20 +19774,6 @@
    "chars": 3478
   },
   {
-   "id": "a86e6718",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2025,
-   "conv": "ext",
-   "tipo": "criterios",
-   "url": "https://www.ucm.es/file/nota-informativa-prolongacion-plazo-resolucion-ld?ver",
-   "pagina": "https://www.ucm.es/libre-designacion-2025-area-de",
-   "enlace": "Se declara la prórroga de un mes adicional para la resolución de la convocatoria",
-   "contexto": "Libre designación 2025 (Área de Administración y Área de Biblioteca) · Convocatoria · Nota informativa:",
-   "txt": "corpus/madrid/sin_materia/2025_nd_criterios_a86e6718.txt",
-   "chars": 1064
-  },
-  {
    "id": "f6d55a0d",
    "ccaa": "madrid",
    "materia": null,
@@ -19843,6 +19802,34 @@
    "chars": 2832
   },
   {
+   "id": "b562132a",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2025,
+   "conv": "ext",
+   "tipo": "criterios",
+   "url": "https://www.ucm.es/file/resolucion-tribunal-2846-report?ver",
+   "pagina": "https://www.ucm.es/escala-auxiliar-administrativa-c2-2024",
+   "enlace": "Resolución de 6 de marzo de 2025, de la Universidad Complutense de Madrid, por la que se nombra el Tribunal Calificador del proceso para ingreso, por el sistema",
+   "contexto": "Adaptaciones concedidas · Listados Definitivos de Admitidos y Excluidos · Tribunal calificador",
+   "txt": "corpus/madrid/sin_materia/2025_nd_criterios_b562132a.txt",
+   "chars": 6888
+  },
+  {
+   "id": "72ea509a",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2025,
+   "conv": "ext",
+   "tipo": "criterios",
+   "url": "https://www.ucm.es/file/resolucion-y-listado-adjudicadas-y-suplentes-becas-del-amo-2025-26-report?ver",
+   "pagina": "https://www.ucm.es/convocatoria-profesores",
+   "enlace": "Listado de candidaturas seleccionadas (6-3-2025)",
+   "contexto": ": Hasta el día 18 de diciembre a las 23:59 · 10 de febrero · Listado de candidaturas seleccionadas (6-3-2025) .",
+   "txt": "corpus/madrid/sin_materia/2026_ext_criterios_72ea509a.txt",
+   "chars": 19771
+  },
+  {
    "id": "df73ff4d",
    "ccaa": "madrid",
    "materia": null,
@@ -19869,34 +19856,6 @@
    "contexto": "Universidad Complutense de Madrid · Concurso méritos 2025 (Área de Biblioteca) · Resolución 26 de junio de 2025",
    "txt": "corpus/madrid/sin_materia/2025_ext_examen_8c63b79c.txt",
    "chars": 192644
-  },
-  {
-   "id": "d54a81a3",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2025,
-   "conv": "ext",
-   "tipo": "examen",
-   "url": "https://bouc.ucm.es/pdf/5707.pdf",
-   "pagina": "https://www.ucm.es/libre-designacion-2025-area-de",
-   "enlace": "BOUC",
-   "contexto": "Universidad Complutense de Madrid · Libre designación 2025 (Área de Administración y Área de Biblioteca) · Convocatoria",
-   "txt": "corpus/madrid/sin_materia/2025_nd_examen_d54a81a3.txt",
-   "chars": 22634
-  },
-  {
-   "id": "c716ab6b",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2025,
-   "conv": "ext",
-   "tipo": "examen",
-   "url": "https://bouc.ucm.es/pdf/5812.pdf",
-   "pagina": "https://www.ucm.es/libre-designacion-2025-area-de",
-   "enlace": "BOUC",
-   "contexto": "Convocatoria · Nota informativa: · Adjudicación",
-   "txt": "corpus/madrid/sin_materia/2025_nd_examen_c716ab6b.txt",
-   "chars": 24525
   },
   {
    "id": "a08c819b",
@@ -20009,6 +19968,20 @@
    "contexto": "Convocatoria Libre Designación de Puestos Funcionales, carácter interna-libre (Res. 22-01-2025) · ANEXO II MODELO DE SOLICITUD. Plazo de presentación de solicitudes: del 6 al 25 de febrero de 2025, ambos inclusive. · Plazo de subsanación: D",
    "txt": "corpus/madrid/sin_materia/2025_modelo_criterios_ec838e39.txt",
    "chars": 10532
+  },
+  {
+   "id": "b71433ec",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2025,
+   "conv": "modelo",
+   "tipo": "criterios",
+   "url": "https://www.ucm.es/file/resolucion-adjudicacion-aux-admva-report?ver",
+   "pagina": "https://www.ucm.es/escala-auxiliar-administrativa-c2-2024",
+   "enlace": "Resolución de 13 de octubre de 2025 de la Universidad Complutense de Madrid, por la que se nombran funcionarios de carrera de la Escala Auxiliar Administrativa,",
+   "contexto": "Convocatoria · Nota informativa · Nombramiento de funcionarios de carrera",
+   "txt": "corpus/madrid/sin_materia/2025_nd_criterios_b71433ec.txt",
+   "chars": 6165
   },
   {
    "id": "6c580ad3",
@@ -20207,20 +20180,6 @@
    "chars": 3292
   },
   {
-   "id": "348d52a9",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2025,
-   "conv": "nd",
-   "tipo": "criterios",
-   "url": "https://www.ucm.es/file/2025-10-20-resolucion-de-adjudicacion-de-ayudas-de-gastos-organizativos-signed?ver",
-   "pagina": "https://www.ucm.es/convocatoria-profesores",
-   "enlace": "Resolución de adjudicación de ayudas para gastos organizativos coordinados por la UCM. Proyecto 2024. Curso 2025-2026.",
-   "contexto": "Presupuesto del BIP: · Firmas de aval · Guía para la participación de la UCM en BIPs 2025-2026",
-   "txt": "corpus/madrid/sin_materia/2025_nd_criterios_348d52a9.txt",
-   "chars": 1522
-  },
-  {
    "id": "0ce4c0df",
    "ccaa": "madrid",
    "materia": null,
@@ -20345,34 +20304,6 @@
    "contexto": "CERRADA · Convocatoria del Programa Erasmus de la Unión Europea para movilidad de personal con fines de formación (STT) 2025 · Plazo de solicitud: del 7 al 22 de abril de 2025",
    "txt": "corpus/madrid/sin_materia/2025_nd_criterios_6df2172c.txt",
    "chars": 2070
-  },
-  {
-   "id": "b71433ec",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2025,
-   "conv": "nd",
-   "tipo": "criterios",
-   "url": "https://www.ucm.es/file/resolucion-adjudicacion-aux-admva-report?ver",
-   "pagina": "https://www.ucm.es/escala-auxiliar-administrativa-c2-2024",
-   "enlace": "Resolución de 13 de octubre de 2025 de la Universidad Complutense de Madrid, por la que se nombran funcionarios de carrera de la Escala Auxiliar Administrativa,",
-   "contexto": "Convocatoria · Nota informativa · Nombramiento de funcionarios de carrera",
-   "txt": "corpus/madrid/sin_materia/2025_nd_criterios_b71433ec.txt",
-   "chars": 6165
-  },
-  {
-   "id": "b562132a",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2025,
-   "conv": "nd",
-   "tipo": "criterios",
-   "url": "https://www.ucm.es/file/resolucion-tribunal-2846-report?ver",
-   "pagina": "https://www.ucm.es/escala-auxiliar-administrativa-c2-2024",
-   "enlace": "Resolución de 6 de marzo de 2025, de la Universidad Complutense de Madrid, por la que se nombra el Tribunal Calificador del proceso para ingreso, por el sistema",
-   "contexto": "Adaptaciones concedidas · Listados Definitivos de Admitidos y Excluidos · Tribunal calificador",
-   "txt": "corpus/madrid/sin_materia/2025_nd_criterios_b562132a.txt",
-   "chars": 6888
   },
   {
    "id": "90248258",
@@ -20501,6 +20432,20 @@
    "chars": 17917
   },
   {
+   "id": "a86e6718",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2025,
+   "conv": "ord",
+   "tipo": "criterios",
+   "url": "https://www.ucm.es/file/nota-informativa-prolongacion-plazo-resolucion-ld?ver",
+   "pagina": "https://www.ucm.es/libre-designacion-2025-area-de",
+   "enlace": "Se declara la prórroga de un mes adicional para la resolución de la convocatoria",
+   "contexto": "Libre designación 2025 (Área de Administración y Área de Biblioteca) · Convocatoria · Nota informativa:",
+   "txt": "corpus/madrid/sin_materia/2025_nd_criterios_a86e6718.txt",
+   "chars": 1064
+  },
+  {
    "id": "3e70ecf1",
    "ccaa": "madrid",
    "materia": null,
@@ -20527,6 +20472,118 @@
    "contexto": "Nota informativa · Aspirantes que han superado el proceso selectivo · Fase de concurso",
    "txt": "corpus/madrid/sin_materia/2025_ord_criterios_da9f260f.txt",
    "chars": 3397
+  },
+  {
+   "id": "d54a81a3",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2025,
+   "conv": "ord",
+   "tipo": "examen",
+   "url": "https://bouc.ucm.es/pdf/5707.pdf",
+   "pagina": "https://www.ucm.es/libre-designacion-2025-area-de",
+   "enlace": "BOUC",
+   "contexto": "Universidad Complutense de Madrid · Libre designación 2025 (Área de Administración y Área de Biblioteca) · Convocatoria",
+   "txt": "corpus/madrid/sin_materia/2025_nd_examen_d54a81a3.txt",
+   "chars": 22634
+  },
+  {
+   "id": "c716ab6b",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2025,
+   "conv": "ord",
+   "tipo": "examen",
+   "url": "https://bouc.ucm.es/pdf/5812.pdf",
+   "pagina": "https://www.ucm.es/libre-designacion-2025-area-de",
+   "enlace": "BOUC",
+   "contexto": "Convocatoria · Nota informativa: · Adjudicación",
+   "txt": "corpus/madrid/sin_materia/2025_nd_examen_c716ab6b.txt",
+   "chars": 24525
+  },
+  {
+   "id": "5f30db43",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2025,
+   "conv": "ord",
+   "tipo": "examen",
+   "url": "https://www.ucm.es/file/acuerdo-de-adaptaciones-ap-c-o-17-11-2025-1?ver",
+   "pagina": "https://www.ucm.es/pau-2026",
+   "enlace": "Acuerdo de 17 de noviembre de 2025 de la Comisión Organizadora de la Prueba de Acceso a la Universidad de la Comunidad de Madrid, por el que se determinan las m",
+   "contexto": "Prueba de Acceso a la Universidad (PAU) · Acceso a Grado para titulados de bachillerato, técnicos superiores de FP o equivalentes. · SI HA REALIZADO EL PAGO DE LA MATRÍCULA DE LA PAU 2026 con tarjeta aquí podrá descargarse el justificante d",
+   "txt": "corpus/madrid/sin_materia/2025_nd_examen_5f30db43.txt",
+   "chars": 29574
+  },
+  {
+   "id": "34ba3315",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2026,
+   "conv": "ext",
+   "tipo": "criterios",
+   "url": "https://www.ucm.es/file/resolucion-nombramiento-tribunal-a1-tg-2024-pi-report?ver",
+   "pagina": "https://www.ucm.es/escala-tecnica-de-gestion-a1-2024",
+   "enlace": "Resolución de 14 de julio de 2026, de la Universidad Complutense de Madrid, por la que se nombra el Tribunal Calificador del proceso selectivo para ingreso, por",
+   "contexto": "Primer Ejercicio · Listado definitivo de admitidos y excluidos · Tribunal calificador",
+   "txt": "corpus/madrid/sin_materia/2024_ext_criterios_34ba3315.txt",
+   "chars": 6407
+  },
+  {
+   "id": "1c432ab3",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2026,
+   "conv": "ext",
+   "tipo": "criterios",
+   "url": "https://www.ucm.es/file/resolucion-nombramiento-tribunal-a2-gestion-2024-pi-report-1?ver",
+   "pagina": "https://www.ucm.es/escala-de-gestion-universitaria-a2-2024",
+   "enlace": "Resolución de 14 de julio de 2026, de la Universidad Complutense de Madrid, por la que se nombra el Tribunal Calificador del proceso selectivo para ingreso, por",
+   "contexto": "Adaptaciones concedidas · Listados definitivos de admitidos y excluidos · Tribunal Calificador",
+   "txt": "corpus/madrid/sin_materia/2024_ext_criterios_1c432ab3.txt",
+   "chars": 6336
+  },
+  {
+   "id": "6a5eb15c",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2026,
+   "conv": "ext",
+   "tipo": "criterios",
+   "url": "https://www.ucm.es/file/resolucion-nombramiento-tribunal-c1-administrativa-2024-pi-report?ver",
+   "pagina": "https://www.ucm.es/escala-administrativa-c1-2024",
+   "enlace": "Resolución de 14 de julio de 2026, de la Universidad Complutense de Madrid, por la que se nombra el Tribunal Calificador del proceso selectivo para ingreso, por",
+   "contexto": "Adaptaciones concedidas · Listados definitivos de admitidos y excluidos · Tribunal calificador",
+   "txt": "corpus/madrid/sin_materia/2024_ext_criterios_6a5eb15c.txt",
+   "chars": 6385
+  },
+  {
+   "id": "46863a01",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2026,
+   "conv": "ext",
+   "tipo": "criterios",
+   "url": "https://www.ucm.es/file/resolucion-nombramiento-tribunal-c1-biblioteca-2024-pi-report?ver",
+   "pagina": "https://www.ucm.es/escala-tecnica-auxiliar-de-biblioteca-2024",
+   "enlace": "Resolución de 14 de julio de 2026, de la Universidad Complutense de Madrid, por la que se nombra el Tribunal Calificador del proceso selectivo para ingreso, por",
+   "contexto": "Ejercicio de la fase de oposición · Listados definitivos de admitidos y excluidos · Tribunal calificador",
+   "txt": "corpus/madrid/sin_materia/2024_ext_criterios_46863a01.txt",
+   "chars": 7321
+  },
+  {
+   "id": "9e53a504",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2026,
+   "conv": "ext",
+   "tipo": "criterios",
+   "url": "https://www.ucm.es/file/resolucion-nombramiento-tribunal-a2-gestion-2024-libre-report?ver",
+   "pagina": "https://www.ucm.es/escala-de-gestion-universitaria-a2-libre-2024",
+   "enlace": "Resolución de 14 de julio de 2026, de la Universidad Complutense de Madrid, por la que se nombra el Tribunal Calificador del proceso selectivo para ingreso, por",
+   "contexto": "Adaptaciones concedidas · Listados definitivos de admitidos y excluidos · Tribunal Calificador",
+   "txt": "corpus/madrid/sin_materia/2024_ext_criterios_9e53a504.txt",
+   "chars": 6342
   },
   {
    "id": "4a8c2079",
@@ -21019,20 +21076,6 @@
    "chars": 5793
   },
   {
-   "id": "72ea509a",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2026,
-   "conv": "ext",
-   "tipo": "criterios",
-   "url": "https://www.ucm.es/file/resolucion-y-listado-adjudicadas-y-suplentes-becas-del-amo-2025-26-report?ver",
-   "pagina": "https://www.ucm.es/convocatoria-profesores",
-   "enlace": "Listado de candidaturas seleccionadas (6-3-2025)",
-   "contexto": ": Hasta el día 18 de diciembre a las 23:59 · 10 de febrero · Listado de candidaturas seleccionadas (6-3-2025) .",
-   "txt": "corpus/madrid/sin_materia/2026_ext_criterios_72ea509a.txt",
-   "chars": 19771
-  },
-  {
    "id": "ebd6fa58",
    "ccaa": "madrid",
    "materia": null,
@@ -21075,6 +21118,20 @@
    "chars": 9968
   },
   {
+   "id": "e9a6465e",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2026,
+   "conv": "ext",
+   "tipo": "criterios",
+   "url": "https://www.ucm.es/file/rsantander24?ver",
+   "pagina": "https://www.ucm.es/convocatoria-alumnos",
+   "enlace": "Resolución",
+   "contexto": "Terceros Países no Asociados: Argentina, Chile, Colombia, Ecuador, Japón, México, Nueva Zelanda, República de Corea (Corea Del Sur), Taiwan, Uruguay. Curso 2026/27. · Del 2 al 19 de Diciembre de 2025. · Relación definitiva de adjudicación d",
+   "txt": "corpus/madrid/sin_materia/2026_nd_criterios_e9a6465e.txt",
+   "chars": 3814
+  },
+  {
    "id": "abd6fd75",
    "ccaa": "madrid",
    "materia": null,
@@ -21084,7 +21141,7 @@
    "url": "https://www.ucm.es/file/resolucion-del-tribunal-cambio-de-fecha-examen-signed?ver",
    "pagina": "https://www.ucm.es/escala-tecnica-de-gestion-a1-2024",
    "enlace": "Resolución de 27 de octubre de 2026, del Tribunal Calificador del proceso selectivo para ingreso, por el sistema de promoción interna en la Escala Técnica de Ge",
-   "contexto": "Escala Técnica de Gestión A1 2024 · Convocatoria · Listado definitivo de admitidos y excluidos",
+   "contexto": "Fase de Oposición · Primer Ejercicio · Listado definitivo de admitidos y excluidos",
    "txt": "corpus/madrid/sin_materia/2026_nd_examen_abd6fd75.txt",
    "chars": 1071
   },
@@ -21215,20 +21272,6 @@
    "chars": 8493
   },
   {
-   "id": "d6294ab7",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2026,
-   "conv": "modelo",
-   "tipo": "criterios",
-   "url": "https://www.ucm.es/file/2-resolucion-parcial-docx-signed?ver",
-   "pagina": "https://www.ucm.es/convocatoria-profesores",
-   "enlace": "Resolución parcial de propuestas seleccionadas (6-3-2026).",
-   "contexto": "CERRADA · Convocatoria de Programas intensivos combinados con participación de la Universidad Complutense de Madrid en calidad de entidad socia curso 2025-2026 · Hasta el 26 de marzo de 2026",
-   "txt": "corpus/madrid/sin_materia/2026_nd_criterios_d6294ab7.txt",
-   "chars": 2023
-  },
-  {
    "id": "8d16b305",
    "ccaa": "madrid",
    "materia": null,
@@ -21269,6 +21312,20 @@
    "contexto": "Buscar: · Buscar en: · Adaptaciones en la PAU",
    "txt": "corpus/madrid/sin_materia/2026_nd_orientaciones_8ad5d949.txt",
    "chars": 3756
+  },
+  {
+   "id": "348d52a9",
+   "ccaa": "madrid",
+   "materia": null,
+   "anio": 2026,
+   "conv": "nd",
+   "tipo": "criterios",
+   "url": "https://www.ucm.es/file/2025-10-20-resolucion-de-adjudicacion-de-ayudas-de-gastos-organizativos-signed?ver",
+   "pagina": "https://www.ucm.es/convocatoria-profesores",
+   "enlace": "Resolución de adjudicación de ayudas para gastos organizativos coordinados por la UCM. Proyecto 2024. Curso 2025-2026.",
+   "contexto": "Presupuesto del BIP: · Firmas de aval · Guía para la participación de la UCM en BIPs 2025-2026",
+   "txt": "corpus/madrid/sin_materia/2025_nd_criterios_348d52a9.txt",
+   "chars": 1522
   },
   {
    "id": "3f7d726b",
@@ -21325,20 +21382,6 @@
    "contexto": "Del 2 al 19 de Diciembre de 2025. · Relación definitiva de adjudicación de plazas de la convocatoria (19-5-2026) . · Listado definitivo de estudiantes propuestos como beneficiarios de las becas Santander-Erasmus 2026-2027 (22-07-2026).",
    "txt": "corpus/madrid/sin_materia/2026_nd_criterios_a83c35e3.txt",
    "chars": 996
-  },
-  {
-   "id": "e9a6465e",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2026,
-   "conv": "nd",
-   "tipo": "criterios",
-   "url": "https://www.ucm.es/file/rsantander24?ver",
-   "pagina": "https://www.ucm.es/convocatoria-alumnos",
-   "enlace": "Resolución",
-   "contexto": "Terceros Países no Asociados: Argentina, Chile, Colombia, Ecuador, Japón, México, Nueva Zelanda, República de Corea (Corea Del Sur), Taiwan, Uruguay. Curso 2026/27. · Del 2 al 19 de Diciembre de 2025. · Relación definitiva de adjudicación d",
-   "txt": "corpus/madrid/sin_materia/2026_nd_criterios_e9a6465e.txt",
-   "chars": 3814
   },
   {
    "id": "dab8a8ab",
@@ -21574,7 +21617,7 @@
    "url": "https://www.ucm.es/file/examen-a2-administraciÓn-definitivo-sin-respuestas-2026?ver",
    "pagina": "https://www.ucm.es/escala-de-gestion-universitaria-a2-2024",
    "enlace": "Cuestionario de preguntas",
-   "contexto": "Escala de Gestión Universitaria A2 2024 · Convocatoria · Fase de Oposición",
+   "contexto": "Convocatoria · Fase de Oposición · Primer Ejercicio",
    "txt": "corpus/madrid/sin_materia/2026_nd_examen_04ee1c4b.txt",
    "chars": 139760
   },
@@ -21588,7 +21631,7 @@
    "url": "https://www.ucm.es/file/acuerdo-distribucion-de-opositores-por-aula-a2-gestion-pi-report?ver",
    "pagina": "https://www.ucm.es/escala-de-gestion-universitaria-a2-2024",
    "enlace": "Acuerdo de 13 de octubre de 2026 del Tribunal Calificador del proceso selectivo para ingreso, por el sistema de promoción interna, en la Escala de Gestión Unive",
-   "contexto": "Convocatoria · Fase de Oposición · Relación de opositores por aula",
+   "contexto": "Fase de Oposición · Primer Ejercicio · Relación de opositores por aula",
    "txt": "corpus/madrid/sin_materia/2026_nd_examen_29b56c4f.txt",
    "chars": 2212
   },
@@ -21602,7 +21645,7 @@
    "url": "https://www.ucm.es/file/acuerdo-adaptaciones-discap-a2-pi-gestion-report?ver",
    "pagina": "https://www.ucm.es/escala-de-gestion-universitaria-a2-2024",
    "enlace": "Acuerdo de 13 de octubre de 2026 del Tribunal Calificador del proceso selectivo para ingreso, por el sistema de promoción interna, en la Escala de Gestión Unive",
-   "contexto": "Fase de Oposición · Relación de opositores por aula · Adaptaciones concedidas",
+   "contexto": "Primer Ejercicio · Relación de opositores por aula · Adaptaciones concedidas",
    "txt": "corpus/madrid/sin_materia/2026_nd_examen_699c5b07.txt",
    "chars": 2201
   },
@@ -21898,7 +21941,7 @@
    "enlace": "Acuerdo de 12 de junio de 2026 de la Comisión de Valoración por el que se publica la valoración definitiva de la segunda fase del concurso general de méritos pa",
    "contexto": "Nota aclaratoria: · Resolución del concurso · Valoración definitiva segunda fase",
    "txt": "corpus/madrid/sin_materia/2026_ord_criterios_03996fbf.txt",
-   "chars": 0
+   "chars": 2402
   },
   {
    "id": "f4d9aa15",
@@ -21912,7 +21955,7 @@
    "enlace": "Acuerdo de 28 de mayo de 2026 de la Comisión de Valoración por el que se publica la valoración provisional de la segunda fase del concurso general de méritos pa",
    "contexto": "Resolución del concurso · Valoración definitiva segunda fase · Valoración provisional segunda fase",
    "txt": "corpus/madrid/sin_materia/2026_ord_criterios_f4d9aa15.txt",
-   "chars": 0
+   "chars": 3042
   },
   {
    "id": "c8923200",
@@ -21926,7 +21969,7 @@
    "enlace": "Acuerdo de 27 de mayo de 2026 de la Comisión de Valoración por el que se publica la valoración definitiva del concurso general de méritos para la provisión de p",
    "contexto": "Valoración definitiva segunda fase · Valoración provisional segunda fase · Valoración definitiva de méritos",
    "txt": "corpus/madrid/sin_materia/2026_ord_criterios_c8923200.txt",
-   "chars": 0
+   "chars": 2349
   },
   {
    "id": "656830d7",
@@ -21940,7 +21983,7 @@
    "enlace": "Acuerdo de 27 de mayo de 2026 de la Comisión de Valoración por el que se publica la valoración definitiva del concurso general de méritos para la provisión de p",
    "contexto": "Valoración definitiva segunda fase · Valoración provisional segunda fase · Valoración definitiva de méritos",
    "txt": "corpus/madrid/sin_materia/2026_ord_criterios_656830d7.txt",
-   "chars": 0
+   "chars": 2348
   },
   {
    "id": "8bf15f6a",
@@ -21954,7 +21997,7 @@
    "enlace": "Acuerdo de 4 de junio de 2026 de la Comisión de Valoración por el que se publica la valoración definitiva de la segunda fase del concurso general de méritos par",
    "contexto": "Nota aclaratoria: · Resolución concurso · Valoración definitiva segunda fase",
    "txt": "corpus/madrid/sin_materia/2026_ord_criterios_8bf15f6a.txt",
-   "chars": 0
+   "chars": 2397
   },
   {
    "id": "53af7f51",
@@ -21968,7 +22011,7 @@
    "enlace": "Acuerdo de 19 de mayo de 2026 de la Comisión de Valoración por el que se publica la valoración provisional de la segunda fase del concurso general de méritos pa",
    "contexto": "Resolución concurso · Valoración definitiva segunda fase · Valoración provisional segunda fase",
    "txt": "corpus/madrid/sin_materia/2026_ord_criterios_53af7f51.txt",
-   "chars": 0
+   "chars": 2954
   },
   {
    "id": "27f8e210",
@@ -21982,7 +22025,7 @@
    "enlace": "Acuerdo de 18 de mayo de 2026 de la Comisión de Valoración por el que se publica la valoración definitiva del concurso general de méritos para la provisión de p",
    "contexto": "Valoración definitiva segunda fase · Valoración provisional segunda fase · Valoración definitiva de méritos",
    "txt": "corpus/madrid/sin_materia/2026_ord_criterios_27f8e210.txt",
-   "chars": 0
+   "chars": 1252
   },
   {
    "id": "75314861",
@@ -21996,7 +22039,7 @@
    "enlace": "Acuerdo de 18 de mayo de 2026 de la Comisión de Valoración por el que se publica la valoración definitiva del concurso general de méritos para la provisión de p",
    "contexto": "Valoración definitiva segunda fase · Valoración provisional segunda fase · Valoración definitiva de méritos",
    "txt": "corpus/madrid/sin_materia/2026_ord_criterios_75314861.txt",
-   "chars": 0
+   "chars": 1251
   },
   {
    "id": "80b1d08b",
@@ -22081,20 +22124,6 @@
    "contexto": "- Coincidencia/incidencias: 5 de junio (V). · Convocatoria · Calendario convocatoria ORDINARIA",
    "txt": "corpus/madrid/sin_materia/2026_ord_examen_78cff03b.txt",
    "chars": 2089
-  },
-  {
-   "id": "2ca20361",
-   "ccaa": "madrid",
-   "materia": null,
-   "anio": 2026,
-   "conv": "ord",
-   "tipo": "examen",
-   "url": "https://www.ucm.es/file/horarios-ordinaria-con-coincidentes-pau-2026-ap-18-02-2026?ver",
-   "pagina": "https://www.ucm.es/pau-2026",
-   "enlace": "Horario materias coincidentes",
-   "contexto": "Convocatoria · Calendario convocatoria ORDINARIA · Horario PAU 2026 ordinaria junio",
-   "txt": "corpus/madrid/sin_materia/2026_ord_examen_2ca20361.txt",
-   "chars": 10445
   }
  ]
 }
