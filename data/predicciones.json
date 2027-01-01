@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01",
+ "generado": "2027-01-01",
  "metodo": "Del corpus (data/corpus.json + corpus/*.txt) a la predicción por comunidad y materia (data/predicciones.json).\n\nMétodo (determinista, sin IA; mismo corpus → misma predicción):\n  1. Cada examen se etiqueta por temas contando las raíces de temario.json (un tema está si suma ≥ 2 apariciones).\n  2. Frecuencia ponderada por antigüedad: el modelo actual de PAU empezó en 2025, así que 2025-2026 pesan más.\n     La extraordinaria pesa algo menos que la ordinaria y los modelos oficiales, la mitad.\n  3. «Rebote»: un tema frecuente que no salió en la última ordinaria sube un poco (las comisiones tienden a rotar).\n  4. Ningún tema baja del 5 %: la predicción ordena el estudio, no autoriza a saltarse temas.\n  5. Validación ciega: se oculta la última ordinaria, se predice con lo anterior y se mide cuántos de los temas\n     que de verdad cayeron estaban en el top. Se compara con el azar. De ahí sale la confianza que ve el estudiante.",
  "ccaa": {
   "andalucia": {
@@ -7183,8 +7183,7 @@
      "anios": [
       2022,
       2023,
-      2025,
-      2026
+      2025
      ],
      "examenes": [
       {
@@ -7210,6 +7209,11 @@
       {
        "anio": 2023,
        "conv": "ext",
+       "url": "https://www.uniovi.es/documents/39158/13774579/PONDERACIONES.pdf/62c612dd-94c9-601b-4fea-a271f2e90bcc?t=1771329552491"
+      },
+      {
+       "anio": 2023,
+       "conv": "ext",
        "url": "https://www.uniovi.es/documents/39158/91b381ff-96ef-57b5-bf19-eb93e22fadbb"
       },
       {
@@ -7231,73 +7235,68 @@
        "anio": 2025,
        "conv": "modelo",
        "url": "https://www.uniovi.es/documents/39158/ede66de3-9cc6-8ee7-85e4-d4951f3fad10"
-      },
-      {
-       "anio": 2026,
-       "conv": "ext",
-       "url": "https://www.uniovi.es/documents/39158/13774579/PONDERACIONES.pdf/62c612dd-94c9-601b-4fea-a271f2e90bcc?t=1771329552491"
       }
      ],
      "temas": [
       {
        "id": "biomoleculas",
        "nombre": "Biomoléculas",
-       "p": 0.703,
+       "p": 0.809,
        "veces": 9,
        "de": 10,
        "ultimo": 2025,
-       "tendencia": "baja",
+       "tendencia": "estable",
        "muestra": "Pregunta 1. Opción A. La intolerancia a la lactosa se debe a la deficiencia de un enzima disacaridasa, la Pregunta 2. Opción B. Tenemos dos tipos celulares, A y B. El tipo A es una célula con un ADN en el que lactasa, de modo que no es posible la ruptura de la lactosa, no puede s…",
        "muestra_url": "https://www.uniovi.es/documents/39158/ede66de3-9cc6-8ee7-85e4-d4951f3fad10"
       },
       {
        "id": "celula",
        "nombre": "La célula",
-       "p": 0.703,
+       "p": 0.809,
        "veces": 9,
        "de": 10,
        "ultimo": 2025,
-       "tendencia": "baja",
+       "tendencia": "estable",
        "muestra": "Pregunta 1. Opción B. En la dieta mediterránea, el aporte de aminoácidos viene dado por el consumo de Pregunta 3. Opción A. El esquema representa distintos tipos de transporte de moléculas a través de una legumbres, huevos, pescado y carnes magras como el pollo. membrana de la cé…",
        "muestra_url": "https://www.uniovi.es/documents/39158/ede66de3-9cc6-8ee7-85e4-d4951f3fad10"
       },
       {
        "id": "molecular",
        "nombre": "Genética molecular y biotecnología",
-       "p": 0.703,
+       "p": 0.809,
        "veces": 9,
        "de": 10,
        "ultimo": 2025,
-       "tendencia": "baja",
+       "tendencia": "estable",
        "muestra": "Pregunta 1. Opción A. La intolerancia a la lactosa se debe a la deficiencia de un enzima disacaridasa, la Pregunta 2. Opción B. Tenemos dos tipos celulares, A y B. El tipo A es una célula con un ADN en el que lactasa, de modo que no es posible la ruptura de la lactosa, no puede s…",
        "muestra_url": "https://www.uniovi.es/documents/39158/ede66de3-9cc6-8ee7-85e4-d4951f3fad10"
       },
       {
        "id": "microbiologia",
        "nombre": "Microbiología",
-       "p": 0.703,
+       "p": 0.809,
        "veces": 9,
        "de": 10,
        "ultimo": 2025,
-       "tendencia": "baja",
+       "tendencia": "estable",
        "muestra": "Pregunta 5. Opción A. Se ha creado una planta que desprende luz de color verde neón en la oscuridad insertando en su ADN genes procedentes del hongo Neonothopanus nambi. Los genes insertados codifican a. ¿Qué proceso tiene lugar en la célula? Justifica tu respuesta (1 punto) los …",
        "muestra_url": "https://www.uniovi.es/documents/39158/ede66de3-9cc6-8ee7-85e4-d4951f3fad10"
       },
       {
        "id": "inmunologia",
        "nombre": "Inmunología",
-       "p": 0.703,
+       "p": 0.809,
        "veces": 9,
        "de": 10,
        "ultimo": 2025,
-       "tendencia": "baja",
+       "tendencia": "estable",
        "muestra": "b. Indica el nombre que recibe el conjunto de las reacciones B y señala dos ejemplos de estas reacciones que ocurran en una célula animal (Calificación 1 punto) Pregunta 5. Opción B. El sistema inmunitario adaptativo depende de muchos factores, como la edad, la c. Indica el nombr…",
        "muestra_url": "https://www.uniovi.es/documents/39158/ede66de3-9cc6-8ee7-85e4-d4951f3fad10"
       },
       {
        "id": "genetica",
        "nombre": "Genética mendeliana",
-       "p": 0.502,
+       "p": 0.578,
        "veces": 6,
        "de": 10,
        "ultimo": 2023,
@@ -7308,7 +7307,7 @@
       {
        "id": "metabolismo",
        "nombre": "Metabolismo",
-       "p": 0.462,
+       "p": 0.517,
        "veces": 5,
        "de": 10,
        "ultimo": 2023,
@@ -7319,7 +7318,7 @@
       {
        "id": "division",
        "nombre": "División celular",
-       "p": 0.428,
+       "p": 0.493,
        "veces": 5,
        "de": 10,
        "ultimo": 2023,
@@ -36295,7 +36294,7 @@
     },
     "dibujoartistico": {
      "nombre": "Dibujo Artístico II",
-     "n_examenes": 6,
+     "n_examenes": 7,
      "anios": [
       2024,
       2025,
@@ -36316,6 +36315,11 @@
        "anio": 2024,
        "conv": "ord",
        "url": "https://www.ucm.es/file/dibujo-artÍstico"
+      },
+      {
+       "anio": 2025,
+       "conv": "ext",
+       "url": "https://www.ucm.es/file/bocm-20250218-32?ver"
       },
       {
        "anio": 2025,
@@ -40821,13 +40825,23 @@
     },
     "tecnologia": {
      "nombre": "Tecnología e Ingeniería II",
-     "n_examenes": 14,
+     "n_examenes": 16,
      "anios": [
       2024,
       2025,
       2026
      ],
      "examenes": [
+      {
+       "anio": 2024,
+       "conv": "ext",
+       "url": "https://www.ucm.es/file/rhp-40002877-a1-pi-tec-gestion-aprobados-ej1-discapa?ver"
+      },
+      {
+       "anio": 2024,
+       "conv": "modelo",
+       "url": "https://www.ucm.es/file/rhp-40002877-a1-pi-tec-gestion-aprobados-ej1-tgral?ver"
+      },
       {
        "anio": 2024,
        "conv": "nd",
@@ -42074,7 +42088,7 @@
     },
     "filosofia": {
      "nombre": "Historia de la Filosofía",
-     "n_examenes": 2,
+     "n_examenes": 3,
      "anios": [
       2024,
       2025
@@ -42088,6 +42102,11 @@
       {
        "anio": 2025,
        "conv": "modelo",
+       "url": "https://www.um.es/documents/1083928/52780368/SOLICITUD+VER+EXAMENES-2025+%281%29.pdf/63a23c6d-69b2-81c1-f808-ac34761f0dfa?t=1730725067889"
+      },
+      {
+       "anio": 2025,
+       "conv": "modelo",
        "url": "https://www.um.es/documents/d/estudios/pau-2025-adap-320-historia-de-la-filosofia-modelo-de-examen-pdf"
       }
      ],
@@ -42095,9 +42114,9 @@
       {
        "id": "platon",
        "nombre": "Platón",
-       "p": 0.494,
+       "p": 0.319,
        "veces": 1,
-       "de": 2,
+       "de": 3,
        "ultimo": 2025,
        "tendencia": "sube",
        "muestra": "3. ¿A quiénes se parecen, según Platón, los extraños prisioneros de la caverna?",
@@ -42106,9 +42125,9 @@
       {
        "id": "medieval",
        "nombre": "Agustín de Hipona / Tomás de Aquino",
-       "p": 0.494,
+       "p": 0.319,
        "veces": 1,
-       "de": 2,
+       "de": 3,
        "ultimo": 2025,
        "tendencia": "sube",
        "muestra": "Texto A “La segunda es la que se deduce de la causa eficiente. Pues nos encontramos que en el mundo sensible hay un orden de causas eficientes. Sin embargo, no encontramos, ni es posible, que algo sea causa eficiente de sí mismo, pues sería anterior a sí mismo, cosa imposible. En…",
@@ -42117,9 +42136,9 @@
       {
        "id": "marx",
        "nombre": "Marx",
-       "p": 0.494,
+       "p": 0.319,
        "veces": 1,
-       "de": 2,
+       "de": 3,
        "ultimo": 2025,
        "tendencia": "sube",
        "muestra": "Texto B.1. “Todas estas consecuencias están determinadas por el hecho de que el trabajador EVALUACIÓN DE BACHILLERATO PARA EL ACCESO A LA UNIVERSIDAD 320 HISTORIA DE LA FILOSOFÍA PAU2025 – MODELO DE EXAMEN se relaciona con el producto de su trabajo como un objeto extraño. Partien…",
@@ -42128,9 +42147,9 @@
       {
        "id": "nietzsche",
        "nombre": "Nietzsche",
-       "p": 0.494,
+       "p": 0.319,
        "veces": 1,
-       "de": 2,
+       "de": 3,
        "ultimo": 2025,
        "tendencia": "sube",
        "muestra": "Texto B.2. “¿Me pregunta usted qué cosas son idiosincrasia en los filósofos?... Por ejemplo, su falta de sentido histórico, su odio a la noción misma de devenir, su egipticismo. Ellos creen otorgar un honor a una cosa cuando la deshistorizan, sub specie aeterni [desde la perspect…",
@@ -42141,7 +42160,7 @@
        "nombre": "Aristóteles",
        "p": 0.05,
        "veces": 0,
-       "de": 2,
+       "de": 3,
        "ultimo": null,
        "tendencia": "estable",
        "muestra": "",
@@ -42152,7 +42171,7 @@
        "nombre": "Descartes",
        "p": 0.05,
        "veces": 0,
-       "de": 2,
+       "de": 3,
        "ultimo": null,
        "tendencia": "estable",
        "muestra": "",
@@ -42163,7 +42182,7 @@
        "nombre": "Hume / Locke",
        "p": 0.05,
        "veces": 0,
-       "de": 2,
+       "de": 3,
        "ultimo": null,
        "tendencia": "estable",
        "muestra": "",
@@ -42174,7 +42193,7 @@
        "nombre": "Kant",
        "p": 0.05,
        "veces": 0,
-       "de": 2,
+       "de": 3,
        "ultimo": null,
        "tendencia": "estable",
        "muestra": "",
@@ -42185,7 +42204,7 @@
        "nombre": "Ortega y Gasset",
        "p": 0.05,
        "veces": 0,
-       "de": 2,
+       "de": 3,
        "ultimo": null,
        "tendencia": "estable",
        "muestra": "",
@@ -42196,7 +42215,7 @@
        "nombre": "Filosofía contemporánea (Arendt, Wittgenstein, Beauvoir…)",
        "p": 0.05,
        "veces": 0,
-       "de": 2,
+       "de": 3,
        "ultimo": null,
        "tendencia": "estable",
        "muestra": "",
@@ -43421,7 +43440,7 @@
     },
     "historiaarte": {
      "nombre": "Historia del Arte",
-     "n_examenes": 3,
+     "n_examenes": 2,
      "anios": [
       2025,
       2026
@@ -43431,11 +43450,6 @@
        "anio": 2025,
        "conv": "modelo",
        "url": "https://www.um.es/documents/d/estudios/pau-2025-adap-321-historia-del-arte-modelo-de-examen-pdf"
-      },
-      {
-       "anio": 2025,
-       "conv": "nd",
-       "url": "https://www.um.es/documents/1083928/52780368/SOLICITUD+VER+EXAMENES-2025+%281%29.pdf/63a23c6d-69b2-81c1-f808-ac34761f0dfa?t=1730725067889"
       },
       {
        "anio": 2026,
@@ -43449,7 +43463,7 @@
        "nombre": "Arte clásico (Grecia y Roma)",
        "p": 0.05,
        "veces": 0,
-       "de": 3,
+       "de": 2,
        "ultimo": null,
        "tendencia": "estable",
        "muestra": "",
@@ -43460,7 +43474,7 @@
        "nombre": "Románico y gótico",
        "p": 0.05,
        "veces": 0,
-       "de": 3,
+       "de": 2,
        "ultimo": null,
        "tendencia": "estable",
        "muestra": "",
@@ -43471,7 +43485,7 @@
        "nombre": "Renacimiento",
        "p": 0.05,
        "veces": 0,
-       "de": 3,
+       "de": 2,
        "ultimo": null,
        "tendencia": "estable",
        "muestra": "",
@@ -43482,7 +43496,7 @@
        "nombre": "Barroco",
        "p": 0.05,
        "veces": 0,
-       "de": 3,
+       "de": 2,
        "ultimo": null,
        "tendencia": "estable",
        "muestra": "",
@@ -43493,7 +43507,7 @@
        "nombre": "Goya y siglo XIX",
        "p": 0.05,
        "veces": 0,
-       "de": 3,
+       "de": 2,
        "ultimo": null,
        "tendencia": "estable",
        "muestra": "",
@@ -43504,7 +43518,7 @@
        "nombre": "Vanguardias y siglo XX",
        "p": 0.05,
        "veces": 0,
-       "de": 3,
+       "de": 2,
        "ultimo": null,
        "tendencia": "estable",
        "muestra": "",
@@ -43516,7 +43530,7 @@
     },
     "ingles": {
      "nombre": "Lengua Extranjera II: Inglés",
-     "n_examenes": 54,
+     "n_examenes": 55,
      "anios": [
       2022,
       2023,
@@ -43672,6 +43686,11 @@
       },
       {
        "anio": 2025,
+       "conv": "modelo",
+       "url": "https://www.um.es/documents/d/estudios/pau-2025-303-ingles-ii-opinion-essay-scoring-rubric_espanol-pdf"
+      },
+      {
+       "anio": 2025,
        "conv": "nd",
        "url": "https://www.um.es/documents/1083928/30935696/PAU_2025_Argument+essay_Scoring+rubric_2025.pdf/ed7e3da1-89cb-ce62-501b-b41ca3028db0?t=1731052728116"
       },
@@ -43712,11 +43731,6 @@
       },
       {
        "anio": 2025,
-       "conv": "nd",
-       "url": "https://www.um.es/documents/d/estudios/pau-2025-303-ingles-ii-opinion-essay-scoring-rubric_espanol-pdf"
-      },
-      {
-       "anio": 2025,
        "conv": "ord",
        "url": "https://www.um.es/documents/d/estudios/303-ingles-pdf"
       },
@@ -43737,6 +43751,26 @@
       },
       {
        "anio": 2026,
+       "conv": "modelo",
+       "url": "https://www.um.es/documents/d/estudios/pau_2026_for-against-essay_scoring-rubric_2026_espanol-pdf"
+      },
+      {
+       "anio": 2026,
+       "conv": "modelo",
+       "url": "https://www.um.es/documents/d/estudios/pau_2026_formal-email_complaint_scoring-rubric_2026_espanol-pdf"
+      },
+      {
+       "anio": 2026,
+       "conv": "modelo",
+       "url": "https://www.um.es/documents/d/estudios/pau_2026_informal-email_scoring-rubric_2026_espanol-pdf"
+      },
+      {
+       "anio": 2026,
+       "conv": "modelo",
+       "url": "https://www.um.es/documents/d/estudios/pau_2026_opinion-essay_scoring-rubric_2026_espanol-pdf"
+      },
+      {
+       "anio": 2026,
        "conv": "nd",
        "url": "https://www.um.es/documents/d/estudios/pau-303-ingles-ii-tablilla-resumen-evaluacion-tarea-6-1-pdf"
       },
@@ -43744,11 +43778,6 @@
        "anio": 2026,
        "conv": "nd",
        "url": "https://www.um.es/documents/d/estudios/pau_2026_for-against-essay_scoring-rubric_2026-pdf"
-      },
-      {
-       "anio": 2026,
-       "conv": "nd",
-       "url": "https://www.um.es/documents/d/estudios/pau_2026_for-against-essay_scoring-rubric_2026_espanol-pdf"
       },
       {
        "anio": 2026,
@@ -43768,17 +43797,7 @@
       {
        "anio": 2026,
        "conv": "nd",
-       "url": "https://www.um.es/documents/d/estudios/pau_2026_formal-email_complaint_scoring-rubric_2026_espanol-pdf"
-      },
-      {
-       "anio": 2026,
-       "conv": "nd",
        "url": "https://www.um.es/documents/d/estudios/pau_2026_informal-email_scoring-rubric_2026-pdf"
-      },
-      {
-       "anio": 2026,
-       "conv": "nd",
-       "url": "https://www.um.es/documents/d/estudios/pau_2026_informal-email_scoring-rubric_2026_espanol-pdf"
       },
       {
        "anio": 2026,
@@ -43787,22 +43806,22 @@
       },
       {
        "anio": 2026,
-       "conv": "nd",
-       "url": "https://www.um.es/documents/d/estudios/pau_2026_opinion-essay_scoring-rubric_2026_espanol-pdf"
+       "conv": "ord",
+       "url": "https://www.um.es/documents/d/estudios/pau2026-303-ingles-junio-pdf"
       },
       {
        "anio": 2026,
        "conv": "ord",
-       "url": "https://www.um.es/documents/d/estudios/pau2026-303-ingles-junio-pdf"
+       "url": "https://www.um.es/documents/d/estudios/pau2027-303-ingles-ii-reunion-ordinaria-resultados-2026-y-estructura-2027-pdf"
       }
      ],
      "temas": [
       {
        "id": "writing",
        "nombre": "Redacción (opinión, carta, email)",
-       "p": 0.836,
+       "p": 0.902,
        "veces": 49,
-       "de": 54,
+       "de": 55,
        "ultimo": 2026,
        "tendencia": "estable",
        "muestra": "PRUEBAS DE ACCESO A LA UNIVERSIDAD 303- INGLÉS PAU2026 - JUNIO NOTA IMPORTANTE La Section I Reading Comprehension contiene un único texto con tres tareas (1, 2, 3). Es necesario responder todas las cuestiones incluidas en esas tres tareas. La Section II Use of English contiene do…",
@@ -43811,9 +43830,9 @@
       {
        "id": "vocab",
        "nombre": "Vocabulario (sinónimos, definiciones)",
-       "p": 0.542,
+       "p": 0.642,
        "veces": 33,
-       "de": 54,
+       "de": 55,
        "ultimo": 2026,
        "tendencia": "estable",
        "muestra": "Before there was Tik Tok, before social networks were even an everyday thing, there were people who described feeling a deep and inexplicable connection with certain animal species. Not as a metaphor, nor as a hobby, but as something they perceived as central to their very being.…",
@@ -43822,9 +43841,9 @@
       {
        "id": "reading",
        "nombre": "Comprensión lectora (true/false, preguntas)",
-       "p": 0.24,
+       "p": 0.239,
        "veces": 15,
-       "de": 54,
+       "de": 55,
        "ultimo": 2026,
        "tendencia": "estable",
        "muestra": "PRUEBAS DE ACCESO A LA UNIVERSIDAD 303- INGLÉS PAU2026 - JUNIO NOTA IMPORTANTE La Section I Reading Comprehension contiene un único texto con tres tareas (1, 2, 3). Es necesario responder todas las cuestiones incluidas en esas tres tareas. La Section II Use of English contiene do…",
@@ -43835,7 +43854,7 @@
        "nombre": "Gramática (reescritura, transformaciones)",
        "p": 0.054,
        "veces": 3,
-       "de": 54,
+       "de": 55,
        "ultimo": 2026,
        "tendencia": "estable",
        "muestra": "USE OF ENGLISH (20 marks) Grammar & Vocabulary GRAMMAR (G) (10) Writers must demonstrate mastery of A1, A2, and B1 grammar. Additionally, formal complaint emails are characterized by the use of two structures in particular: the passive voice (for the sender to explain what happen…",
@@ -43846,31 +43865,15 @@
        "nombre": "Mediación",
        "p": 0.05,
        "veces": 1,
-       "de": 54,
+       "de": 55,
        "ultimo": 2024,
        "tendencia": "estable",
        "muestra": "d) Email writing. One of your two best friends has decided to do a university degree in England, so you would like to throw him/her a surprise going-away party. WRITE AN EMAIL to your other best friend to, at least, (a) explain to him/her your ideas regarding the theme and overal…",
        "muestra_url": "https://www.um.es/documents/1083928/30935700/EBAU2024-junio+303+INGLE%CC%81S+II+Examen+y+criterios.pdf/72138963-c9b3-4c06-403d-488c1663e5b6?t=1718172588327"
       }
      ],
-     "validacion": {
-      "anio": 2026,
-      "k": 3,
-      "aciertos": 3,
-      "tasa": 1.0,
-      "azar": 0.6,
-      "top": [
-       "writing",
-       "vocab",
-       "reading"
-      ],
-      "reales": [
-       "reading",
-       "vocab",
-       "writing"
-      ]
-     },
-     "confianza": "alta"
+     "validacion": null,
+     "confianza": "baja"
     },
     "italiano": {
      "nombre": "Lengua Extranjera II: Italiano",
@@ -44227,7 +44230,7 @@
     },
     "lengua": {
      "nombre": "Lengua Castellana y Literatura II",
-     "n_examenes": 24,
+     "n_examenes": 25,
      "anios": [
       2022,
       2023,
@@ -44250,6 +44253,11 @@
        "anio": 2022,
        "conv": "ext",
        "url": "https://www.um.es/documents/1083928/43018077/201-LENGUA+ESTADISTICA+EBAU+2022.pdf/8d778f37-2fd7-975b-1d24-100927d730a8?t=1696504791335"
+      },
+      {
+       "anio": 2022,
+       "conv": "modelo",
+       "url": "https://www.um.es/documents/877924/4876689/EBAU2022+LENGUA+CASTELLANA+Y+LITERATURA+Contenidos+y+estructura+%28revisado+29+nov+2021%29.pdf/db238b25-4e2f-7705-67eb-15a5b4c75833?t=1638255650349"
       },
       {
        "anio": 2022,
@@ -44361,9 +44369,9 @@
       {
        "id": "morfologia",
        "nombre": "Léxico, morfología y semántica",
-       "p": 0.694,
-       "veces": 17,
-       "de": 24,
+       "p": 0.697,
+       "veces": 18,
+       "de": 25,
        "ultimo": 2026,
        "tendencia": "estable",
        "muestra": "5. ANÁLISIS MORFOLÓGICO. Localice en el primer párrafo del texto (indicando el número de línea) y describa las tres palabras de una de estas dos series. (0,75 p.) 5A. (1) un sustantivo, (2) un verbo en pasado, (3) un adverbio. 5B. (1) un pronombre, (2) un verbo en subjuntivo, (3)…",
@@ -44372,9 +44380,9 @@
       {
        "id": "sintaxis",
        "nombre": "Sintaxis (oración compuesta)",
-       "p": 0.687,
-       "veces": 17,
-       "de": 24,
+       "p": 0.691,
+       "veces": 18,
+       "de": 25,
        "ultimo": 2026,
        "tendencia": "estable",
        "muestra": "4. ANÁLISIS SINTÁCTICO. Lea la siguiente oración y conteste las cuestiones planteadas: «Las hijas de mi amiga Carmen, que son mellizas, ven felices películas clásicas en su casa»",
@@ -44383,9 +44391,9 @@
       {
        "id": "argumentacion",
        "nombre": "Texto argumentativo / opinión",
-       "p": 0.664,
-       "veces": 16,
-       "de": 24,
+       "p": 0.668,
+       "veces": 17,
+       "de": 25,
        "ultimo": 2026,
        "tendencia": "estable",
        "muestra": "1. Lea el texto anterior y conteste las siguientes cuestiones: 1.1. Indique el tema y las ideas principales del texto. (0,75 p.) [4-5 líneas] 1.2. Redacte un texto argumentativo (introducción, argumentos/contraargumentos y conclusión) partiendo de la tesis o de las ideas relevant…",
@@ -44394,9 +44402,9 @@
       {
        "id": "lit27",
        "nombre": "Literatura: 27, Lorca, poesía de posguerra",
-       "p": 0.355,
+       "p": 0.35,
        "veces": 5,
-       "de": 24,
+       "de": 25,
        "ultimo": 2026,
        "tendencia": "sube",
        "muestra": "7.2. Identifique los temas/personajes/argumento que parecen en este texto. (1 p.) [15-20 líneas] Dependiendo del texto seleccionado, se tendrá que responder a una de las siguientes cuestiones: • Temas en el poema de Miguel Hernández (si sale un poema de Miguel Hernández). • Temas…",
@@ -44405,9 +44413,9 @@
       {
        "id": "novela",
        "nombre": "Novela del siglo XX y actual",
-       "p": 0.309,
+       "p": 0.304,
        "veces": 4,
-       "de": 24,
+       "de": 25,
        "ultimo": 2026,
        "tendencia": "sube",
        "muestra": "7.1.1. Identifique al autor y la obra de la que forma parte. A continuación, contextualícela en el marco de la historia de la literatura. (1 p.) [15-25 líneas] 7.1.2. Identifique los temas que aparecen en este texto. (1 p.) [15-20 líneas] 7.1.3. Identifique y explique qué caracte…",
@@ -44416,9 +44424,9 @@
       {
        "id": "teatro",
        "nombre": "Teatro del siglo XX",
-       "p": 0.297,
+       "p": 0.292,
        "veces": 6,
-       "de": 24,
+       "de": 25,
        "ultimo": 2026,
        "tendencia": "estable",
        "muestra": "7. Elija uno de estos dos apartados y responda a las cuestiones que se plantean en cada caso: 7.1. TEXTO 1. Lea atentamente el texto y responda las siguientes cuestiones: (Se oyen unas voces y entra en escena MARÍA JOSEFA, la madre de BERNARDA, viejísima, ataviada con flores en l…",
@@ -44427,9 +44435,9 @@
       {
        "id": "comprension",
        "nombre": "Comprensión y resumen del texto",
-       "p": 0.27,
-       "veces": 10,
-       "de": 24,
+       "p": 0.279,
+       "veces": 11,
+       "de": 25,
        "ultimo": 2024,
        "tendencia": "baja",
        "muestra": "PREGUNTAS: 1. Comunicación escrita. Sobre el texto elegido (A o B), responde a las siguientes cuestiones: 1.1. Resumen. {1 punto} [Extensión: 6-8 líneas] 1.2. Adecuación, coherencia y cohesión. {1,5 puntos} [Extensión: 15-20 líneas] 1.3. Comentario. {2 puntos} [Argumentación sobr…",
@@ -44439,8 +44447,8 @@
        "id": "lit98",
        "nombre": "Literatura: Modernismo y 98, novecentismo",
        "p": 0.05,
-       "veces": 1,
-       "de": 24,
+       "veces": 2,
+       "de": 25,
        "ultimo": 2023,
        "tendencia": "estable",
        "muestra": "2. Conocimiento de la lengua. Responde a UNA de las dos baterías de preguntas siguientes. (2A) (2B) 2.1. Morfología: Análisis morfológico de las 2.1. Morfología: Análisis morfológico de las siguientes cinco palabras pertenecientes a la siguientes cinco palabras pertenecientes a l…",
@@ -44548,7 +44556,7 @@
     },
     "matccss": {
      "nombre": "Matemáticas Aplicadas a las CC. Sociales II",
-     "n_examenes": 26,
+     "n_examenes": 28,
      "anios": [
       2022,
       2023,
@@ -44615,11 +44623,21 @@
       {
        "anio": 2024,
        "conv": "ext",
+       "url": "https://www.um.es/documents/1083928/30935658/EBAU2024+307+MATES+APLICADAS+CCSS+Estructura+de+la+prueba+e+Informe+v+1.pdf/b5a17d4b-3478-2330-856f-4b96b75ce6c2?t=1704142428143"
+      },
+      {
+       "anio": 2024,
+       "conv": "ext",
        "url": "https://www.um.es/documents/1083928/30935662/EBAU2024-JULIO+307+MATEMA%CC%81TICAS+APLIC+CCSS.pdf/863cb4cd-d2ca-bfd5-ea75-19f2e50ba10b?t=1720601582194"
       },
       {
        "anio": 2024,
-       "conv": "nd",
+       "conv": "modelo",
+       "url": "https://www.um.es/documents/1083928/30935658/EBAU2024+207+MATES+APLICADAS+CCSS+Estructura+de+la+prueba+e+Informe+v1.pdf/c790dba2-c487-a22c-0052-f8454d432b47?t=1695623908146"
+      },
+      {
+       "anio": 2024,
+       "conv": "modelo",
        "url": "https://www.um.es/documents/1083928/30935658/PAU+2025+307+MATEMA%CC%81TICAS+APLICADAS+A+LAS+CC.SS.+Acta+reunio%CC%81n+14-10-24.pdf/c2b16d54-5e86-d6cb-f665-869321ee0d19?t=1729090469652"
       },
       {
@@ -44665,6 +44683,11 @@
       {
        "anio": 2026,
        "conv": "ext",
+       "url": "https://www.um.es/documents/d/estudios/pau2026-307-matematicas-aplicadas-a-las-ccss-estadisticas-de-la-materia-pdf"
+      },
+      {
+       "anio": 2026,
+       "conv": "ext",
        "url": "https://www.um.es/documents/d/estudios/pau2027-307-matematicas-aplicadas-a-las-ccss-acta-reunion-22-9-26-pdf"
       },
       {
@@ -44679,11 +44702,6 @@
       },
       {
        "anio": 2026,
-       "conv": "nd",
-       "url": "https://www.um.es/documents/d/estudios/pau2026-307-matematicas-aplicadas-a-las-ccss-estadisticas-de-la-materia-pdf"
-      },
-      {
-       "anio": 2026,
        "conv": "ord",
        "url": "https://www.um.es/documents/d/estudios/pau2026-307-matematicas-aplicadas-a-las-cc-ss-pdf"
       }
@@ -44692,9 +44710,9 @@
       {
        "id": "funciones",
        "nombre": "Funciones y derivadas",
-       "p": 0.634,
-       "veces": 18,
-       "de": 26,
+       "p": 0.648,
+       "veces": 20,
+       "de": 28,
        "ultimo": 2026,
        "tendencia": "estable",
        "muestra": "PREGUNTA 2: (3 puntos) Wiam podrá acceder a una importante cantidad de dinero si consigue desbloquear una caja fuerte con un PIN de cinco dígitos, resolviendo un reto de análisis matemático. Para ello, y dada la función 2𝑥𝑥 2 + 6 𝑓𝑓(𝑥𝑥) = 𝑥𝑥 − 1 tiene que: a) Calcular el dominio …",
@@ -44703,9 +44721,9 @@
       {
        "id": "probabilidad",
        "nombre": "Probabilidad",
-       "p": 0.604,
-       "veces": 17,
-       "de": 26,
+       "p": 0.619,
+       "veces": 19,
+       "de": 28,
        "ultimo": 2026,
        "tendencia": "estable",
        "muestra": "PREGUNTA 1: (3 puntos) Para celebrar el fin de la PAU, Lorena, Ana y Sofía planean un interrail por Italia. En Roma dudan entre dos rutas en tren: Roma Trastévere–La Giustiniana (ruta 1) y La Giustiniana–Bracciano (ruta 2). Para decidir qué ruta hacer consultan en www.interrail.e…",
@@ -44714,9 +44732,9 @@
       {
        "id": "inferencia",
        "nombre": "Inferencia y distribución normal",
-       "p": 0.55,
-       "veces": 15,
-       "de": 26,
+       "p": 0.568,
+       "veces": 17,
+       "de": 28,
        "ultimo": 2026,
        "tendencia": "estable",
        "muestra": "El gasto diario por joven en Roma sigue una distribución Normal de media desconocida y desviación típica σ=27 euros. Tomando una muestra aleatoria de 81 jóvenes, se ha obtenido el siguiente intervalo de confianza para la media poblacional (94,12, 105,88).",
@@ -44725,9 +44743,9 @@
       {
        "id": "matrices",
        "nombre": "Matrices y sistemas",
-       "p": 0.483,
-       "veces": 13,
-       "de": 26,
+       "p": 0.505,
+       "veces": 15,
+       "de": 28,
        "ultimo": 2026,
        "tendencia": "sube",
        "muestra": "OPCIÓN A Dadas las matrices 3 𝑘𝑘 −𝑘𝑘 1 −1 −2 0 1 𝐴𝐴 = �2 −1 −4� 𝐵𝐵 = � 0 2� 𝐶𝐶 = � � 0 −1 1 1 0 −2 −1 0",
@@ -44736,9 +44754,9 @@
       {
        "id": "progl",
        "nombre": "Programación lineal",
-       "p": 0.448,
+       "p": 0.425,
        "veces": 11,
-       "de": 26,
+       "de": 28,
        "ultimo": 2026,
        "tendencia": "estable",
        "muestra": "OPCIÓN A Una panadería artesana de Murcia proveerá el pan para The Champions Burger Murcia 2026. Produce dos tipos de panes: el pan Premium y el pan Clásico. Cada hornada de pan Premium genera un beneficio de 900 euros, y cada hornada de pan Clásico, de 700 euros. Una hornada de …",
@@ -44747,9 +44765,9 @@
       {
        "id": "integrales",
        "nombre": "Integrales y áreas",
-       "p": 0.394,
-       "veces": 9,
-       "de": 26,
+       "p": 0.42,
+       "veces": 11,
+       "de": 28,
        "ultimo": 2026,
        "tendencia": "estable",
        "muestra": "Si se comete un error que pueda influir en resultados posteriores en la misma pregunta, se tendrá en cuenta si existe coherencia de la respuesta final con ese resultado erróneo intermedio obtenido. En caso de tal coherencia, se valorará el resto de las cuestiones de la misma preg…",
@@ -44766,8 +44784,8 @@
        "funciones",
        "probabilidad",
        "inferencia",
-       "progl",
        "matrices",
+       "progl",
        "integrales"
       ],
       "reales": [
@@ -44783,7 +44801,7 @@
     },
     "matematicas2": {
      "nombre": "Matemáticas II",
-     "n_examenes": 33,
+     "n_examenes": 35,
      "anios": [
       2022,
       2023,
@@ -44859,6 +44877,11 @@
       },
       {
        "anio": 2023,
+       "conv": "ext",
+       "url": "https://www.um.es/documents/877924/4876708/EBAU2021+MATEMATICAS+II-Orientaciones+%28COPIA%29.pdf/8b73efd7-140f-d387-9d9b-635230607a99?t=1610960763846"
+      },
+      {
+       "anio": 2023,
        "conv": "modelo",
        "url": "https://www.um.es/documents/1083928/30935670/EBAU2023+Matem%C3%A1ticas+II_Matriz+de+especificaciones.pdf/4516fd2a-8ccc-d017-f370-a77f8937818c?t=1675847842942"
       },
@@ -44871,6 +44894,11 @@
        "anio": 2023,
        "conv": "ord",
        "url": "https://www.um.es/documents/1083928/30935674/206+MATEMA%CC%81TICAS+II+EBAU2023+JUNIO+RESUELTO.pdf/d726fc21-27b0-f251-e922-b47cd4497633?t=1686724679912"
+      },
+      {
+       "anio": 2024,
+       "conv": "ext",
+       "url": "https://www.um.es/documents/1083928/30935670/EBAU2024+306+Orientaciones.pdf/ad97b95f-baed-22c7-df30-28ef08842337?t=1712563108086"
       },
       {
        "anio": 2024,
@@ -44962,9 +44990,9 @@
       {
        "id": "matrices",
        "nombre": "Matrices y determinantes",
-       "p": 0.877,
-       "veces": 29,
-       "de": 33,
+       "p": 0.883,
+       "veces": 31,
+       "de": 35,
        "ultimo": 2026,
        "tendencia": "estable",
        "muestra": "b) El determinante de la matriz de coeficientes es 1 1 1 1 2 −1 = −7. 2 −1 1 Como es no nulo, el rango de la matriz de coeficientes es 3, ası́ es que, por el teorema de Rouché-Frobenius, el sistema es compatible determinado, es decir, tiene una única solución. Podemos calcular…",
@@ -44973,9 +45001,9 @@
       {
        "id": "geometria",
        "nombre": "Geometría en el espacio",
-       "p": 0.818,
-       "veces": 29,
-       "de": 33,
+       "p": 0.821,
+       "veces": 31,
+       "de": 35,
        "ultimo": 2026,
        "tendencia": "estable",
        "muestra": "Por la propia naturaleza de la disciplina, una misma pregunta puede admitir diferentes so- luciones correctas. Por supuesto, cualquier solución de cualquiera de las preguntas del examen que sea correcta y esté bien argumentada deberá ser considerada como válida en el proceso …",
@@ -44984,9 +45012,9 @@
       {
        "id": "integrales",
        "nombre": "Integrales y áreas",
-       "p": 0.818,
-       "veces": 29,
-       "de": 33,
+       "p": 0.821,
+       "veces": 31,
+       "de": 35,
        "ultimo": 2026,
        "tendencia": "estable",
        "muestra": "Pregunta 2: sentido de la medida (2 puntos) Considere un punto P de coordenadas (a, b) que está en el primer cuadrante, sobre una circunferencia de radio 10 centrada en el origen O(0, 0). Sea x el ángulo que forma el radio OP con el eje horizontal (o eje X), medido en radianes.…",
@@ -44995,9 +45023,9 @@
       {
        "id": "probabilidad",
        "nombre": "Probabilidad y distribuciones",
-       "p": 0.818,
-       "veces": 29,
-       "de": 33,
+       "p": 0.821,
+       "veces": 31,
+       "de": 35,
        "ultimo": 2026,
        "tendencia": "estable",
        "muestra": "a) (0,75 ptos.) Calcule la probabilidad de que la pieza sea defectuosa.",
@@ -45006,9 +45034,9 @@
       {
        "id": "sistemas",
        "nombre": "Sistemas de ecuaciones (discusión)",
-       "p": 0.759,
-       "veces": 24,
-       "de": 33,
+       "p": 0.77,
+       "veces": 26,
+       "de": 35,
        "ultimo": 2026,
        "tendencia": "estable",
        "muestra": "Pregunta 1: Sentido numérico y algebraico (2 puntos) Darı́o y Cayetana están organizando un pequeño negocio y deciden invertir dinero en tres cosas: x miles de euros en publicidad, y miles de euros en materiales, z miles de euros en logı́stica. El reparto depende de un paráme…",
@@ -45017,9 +45045,9 @@
       {
        "id": "limites",
        "nombre": "Límites y continuidad",
-       "p": 0.719,
-       "veces": 24,
-       "de": 33,
+       "p": 0.732,
+       "veces": 26,
+       "de": 35,
        "ultimo": 2026,
        "tendencia": "estable",
        "muestra": "2 # Justifique que la derivada la función f (x) = x ln(x + 1) alcanza el valor 4.1) [2\"ptos.] 25 ln en algún punto del intervalo (1, 2). 2 1 4.2) Considere la función f (x) = + cos(x), donde la variable x está expresada en radia- 2 nes. $ a) [0,5 ptos.] Calcule la integral indefi…",
@@ -45028,9 +45056,9 @@
       {
        "id": "derivadas",
        "nombre": "Derivadas y aplicaciones",
-       "p": 0.696,
-       "veces": 23,
-       "de": 33,
+       "p": 0.71,
+       "veces": 25,
+       "de": 35,
        "ultimo": 2026,
        "tendencia": "baja",
        "muestra": "Pregunta 4: sentido de la medida (a elegir entre 4.1 y 4.2, de 2 puntos cada una) Opción 4.1 (2 ptos.): Justifique que la derivada de la función f (x) = ex (x − 1) + 1 − x se anula en algún punto del intervalo (0, 1). Solución: La función es continua en [0, 1], derivable en …",
@@ -45177,7 +45205,7 @@
      "confianza": "sin_temario"
     }
    },
-   "predecibilidad": 0.89
+   "predecibilidad": 0.88
   },
   "navarra": {
    "nombre": "Comunidad Foral de Navarra",
@@ -57046,7 +57074,7 @@
     },
     "dibujo": {
      "nombre": "Dibujo Técnico II",
-     "n_examenes": 22,
+     "n_examenes": 23,
      "anios": [
       2022,
       2023,
@@ -57164,6 +57192,11 @@
        "anio": 2026,
        "conv": "nd",
        "url": "https://universitats.gva.es/documents/389338055/389340468/DITE+Acta+octubre+2026+PAU+2027.pdf/58e3e88a-5b25-8133-27f8-5e315afb0ea8?t=1793971100061"
+      },
+      {
+       "anio": 2026,
+       "conv": "nd",
+       "url": "https://universitats.gva.es/documents/389338055/389340468/DTAP+Acta+octubre+2026+PAU+2027.pdf/6d60dbf0-8f86-02aa-3e67-dadf5b7436c5?t=1796286783449"
       }
      ],
      "temas": [
@@ -57171,8 +57204,8 @@
        "id": "normalizacion",
        "nombre": "Normalización y vistas",
        "p": 0.9,
-       "veces": 22,
-       "de": 22,
+       "veces": 23,
+       "de": 23,
        "ultimo": 2026,
        "tendencia": "estable",
        "muestra": "2) BLOQUE “SISTEMAS DE REPRESENTACIÓN”. Competencia: Representar la realidad tridimensional sobre la superficie del plano mediante los diferentes sistemas de representación, valorando la importancia del dibujo en arquitectura, ingeniería, diseño y otros ámbitos artísticos. Tendrá…",
@@ -57181,9 +57214,9 @@
       {
        "id": "axonometrico",
        "nombre": "Axonométrico y perspectiva",
-       "p": 0.883,
-       "veces": 21,
-       "de": 22,
+       "p": 0.884,
+       "veces": 22,
+       "de": 23,
        "ultimo": 2026,
        "tendencia": "estable",
        "muestra": "2) BLOQUE “SISTEMAS DE REPRESENTACIÓN”. Competencia: Representar la realidad tridimensional sobre la superficie del plano mediante los diferentes sistemas de representación, valorando la importancia del dibujo en arquitectura, ingeniería, diseño y otros ámbitos artísticos. Tendrá…",
@@ -57192,9 +57225,9 @@
       {
        "id": "geometriaplana",
        "nombre": "Geometría plana (tangencias, transformaciones)",
-       "p": 0.824,
+       "p": 0.774,
        "veces": 19,
-       "de": 22,
+       "de": 23,
        "ultimo": 2026,
        "tendencia": "estable",
        "muestra": "1) BLOQUE “GEOMETRÍA MÉTRICA. CONSTRUCCIONES GEOMÉTRICAS”. Competencia: Resolver gráficamente operaciones matemáticas, relaciones, construcciones y transformaciones, aplicando fundamentos de geometría métrica a través de razonamientos inductivos, deductivos y lógicos. Tendrá 1 pr…",
@@ -57203,20 +57236,20 @@
       {
        "id": "diedrico",
        "nombre": "Sistema diédrico",
-       "p": 0.699,
+       "p": 0.656,
        "veces": 16,
-       "de": 22,
+       "de": 23,
        "ultimo": 2026,
-       "tendencia": "sube",
+       "tendencia": "estable",
        "muestra": "2) BLOQUE “SISTEMAS DE REPRESENTACIÓN”. Competencia: Representar la realidad tridimensional sobre la superficie del plano mediante los diferentes sistemas de representación, valorando la importancia del dibujo en arquitectura, ingeniería, diseño y otros ámbitos artísticos. Tendrá…",
        "muestra_url": "https://universitats.gva.es/documents/389338055/389339991/DITE+Modelo+de+Examen+PAU+2026.pdf/22b45c75-64bd-fb54-cb2b-d9556e8a0042?t=1781007396706"
       },
       {
        "id": "conicas",
        "nombre": "Cónicas",
-       "p": 0.633,
-       "veces": 15,
-       "de": 22,
+       "p": 0.649,
+       "veces": 16,
+       "de": 23,
        "ultimo": 2026,
        "tendencia": "estable",
        "muestra": "6 BLOQUE C. Sistemas de representación del espacio aplicados y Normalización y diseño de proyectos (aplicación de la perspectiva cónica) BLOC C. Sistemes de representación de l’espai aplicats i Normalització i disseny de proyectes (aplicació de la perspectiva cònica)",
@@ -58154,7 +58187,7 @@
     },
     "fundamentosart": {
      "nombre": "Fundamentos Artísticos",
-     "n_examenes": 14,
+     "n_examenes": 15,
      "anios": [
       2022,
       2023,
@@ -58227,6 +58260,11 @@
        "anio": 2026,
        "conv": "modelo",
        "url": "https://universitats.gva.es/documents/389338055/389339991/FUAR+Modelo+de+Examen+PAU+2026.pdf/5234f87e-c7ce-5888-7751-ee75207bbcd4?t=1781007396706"
+      },
+      {
+       "anio": 2026,
+       "conv": "modelo",
+       "url": "https://universitats.gva.es/documents/389338055/389340468/FUAR+Acta+octubre+2026+PAU+2027.pdf/92dcc116-5950-cc2b-f777-e0e9e4ce9168?t=1796286835208"
       },
       {
        "anio": 2026,
@@ -58412,7 +58450,7 @@
     },
     "geologia": {
      "nombre": "Geología y Ciencias Ambientales",
-     "n_examenes": 12,
+     "n_examenes": 13,
      "anios": [
       2022,
       2023,
@@ -58480,37 +58518,42 @@
        "anio": 2026,
        "conv": "modelo",
        "url": "https://universitats.gva.es/documents/389338055/389339991/GECA+Modelo+de+Examen+PAU+2026.pdf/d273781c-3971-aaad-c563-6f2915c49e8a?t=1781007396706"
+      },
+      {
+       "anio": 2026,
+       "conv": "nd",
+       "url": "https://universitats.gva.es/documents/389338055/389340468/GECA+Acta+octubre+2026+PAU+2027.pdf/e4cca476-0741-1d54-7caa-cb10d824c168?t=1796286881252"
       }
      ],
      "temas": [
       {
        "id": "tectonica",
        "nombre": "Tectónica y riesgos geológicos",
-       "p": 0.765,
+       "p": 0.67,
        "veces": 9,
-       "de": 12,
+       "de": 13,
        "ultimo": 2026,
-       "tendencia": "sube",
+       "tendencia": "estable",
        "muestra": "CARACTERÍSTIQUES DE L’EXAMEN i CRITERIS GENERALS DE CORRECCIÓ CARACTERÍSTICAS DEL EXAMEN y CRITERIOS GENERALES DE CORRECCIÓN La prova de Geologia i Ciències Ambientals consistirà en un únic model d'examen. L'examen estarà estructurat en diferents Blocs, estos són: Bloc 1. Experim…",
        "muestra_url": "https://universitats.gva.es/documents/389338055/389339991/GECA+Modelo+de+Examen+PAU+2026.pdf/d273781c-3971-aaad-c563-6f2915c49e8a?t=1781007396706"
       },
       {
        "id": "minerales",
        "nombre": "Minerales y rocas",
-       "p": 0.765,
+       "p": 0.67,
        "veces": 9,
-       "de": 12,
+       "de": 13,
        "ultimo": 2026,
-       "tendencia": "sube",
+       "tendencia": "estable",
        "muestra": "CARACTERÍSTIQUES DE L’EXAMEN i CRITERIS GENERALS DE CORRECCIÓ CARACTERÍSTICAS DEL EXAMEN y CRITERIOS GENERALES DE CORRECCIÓN La prova de Geologia i Ciències Ambientals consistirà en un únic model d'examen. L'examen estarà estructurat en diferents Blocs, estos són: Bloc 1. Experim…",
        "muestra_url": "https://universitats.gva.es/documents/389338055/389339991/GECA+Modelo+de+Examen+PAU+2026.pdf/d273781c-3971-aaad-c563-6f2915c49e8a?t=1781007396706"
       },
       {
        "id": "recursos",
        "nombre": "Recursos y medio ambiente",
-       "p": 0.71,
+       "p": 0.634,
        "veces": 8,
-       "de": 12,
+       "de": 13,
        "ultimo": 2026,
        "tendencia": "estable",
        "muestra": "CARACTERÍSTIQUES DE L’EXAMEN i CRITERIS GENERALS DE CORRECCIÓ CARACTERÍSTICAS DEL EXAMEN y CRITERIOS GENERALES DE CORRECCIÓN La prova de Geologia i Ciències Ambientals consistirà en un únic model d'examen. L'examen estarà estructurat en diferents Blocs, estos són: Bloc 1. Experim…",
@@ -58519,11 +58562,11 @@
       {
        "id": "procesos",
        "nombre": "Procesos externos y mapas geológicos",
-       "p": 0.692,
+       "p": 0.606,
        "veces": 9,
-       "de": 12,
+       "de": 13,
        "ultimo": 2026,
-       "tendencia": "estable",
+       "tendencia": "baja",
        "muestra": "Responga a les següents qüestions: 1.1 Quantes discontinuïtats estratigràfiques existeixen en el tall? Identifique-les esmentant els materials que les delimiten i justifique la seua resposta (1 punt) 1.2 Descriga la història geològica del tall geològic (1 punt)",
        "muestra_url": "https://universitats.gva.es/documents/389338055/389339991/GECA+Modelo+de+Examen+PAU+2026.pdf/d273781c-3971-aaad-c563-6f2915c49e8a?t=1781007396706"
       }
@@ -58927,7 +58970,7 @@
     },
     "historiaarte": {
      "nombre": "Historia del Arte",
-     "n_examenes": 13,
+     "n_examenes": 14,
      "anios": [
       2022,
       2023,
@@ -59000,15 +59043,20 @@
        "anio": 2026,
        "conv": "modelo",
        "url": "https://universitats.gva.es/documents/389338055/389339991/HART+Modelo+de+Examen+PAU+2026.pdf/0bf817de-00f5-a093-cbda-f481ab1269b7?t=1781007396706"
+      },
+      {
+       "anio": 2026,
+       "conv": "modelo",
+       "url": "https://universitats.gva.es/documents/389338055/389340468/HART+Acta+octubre+2026+PAU+2027.pdf/18f3ad52-e74f-329a-6979-06145a172721?t=1796286943646"
       }
      ],
      "temas": [
       {
        "id": "clasico",
        "nombre": "Arte clásico (Grecia y Roma)",
-       "p": 0.614,
+       "p": 0.564,
        "veces": 7,
-       "de": 13,
+       "de": 14,
        "ultimo": 2026,
        "tendencia": "sube",
        "muestra": "3.1. Explica la funció i el simbolisme de l’arquitectura en la Roma clàssica, en relació amb el seu context social i polític.",
@@ -59017,9 +59065,9 @@
       {
        "id": "renacimiento",
        "nombre": "Renacimiento",
-       "p": 0.5,
+       "p": 0.468,
        "veces": 6,
-       "de": 13,
+       "de": 14,
        "ultimo": 2026,
        "tendencia": "estable",
        "muestra": "1.1. Cúpula de Santa Maria del Fiore, de Brunelleschi (imatge 1). 1.2. La família de Carles IV, de Francisco de Goya (imatge 2).",
@@ -59028,9 +59076,9 @@
       {
        "id": "barroco",
        "nombre": "Barroco",
-       "p": 0.472,
+       "p": 0.434,
        "veces": 5,
-       "de": 13,
+       "de": 14,
        "ultimo": 2025,
        "tendencia": "sube",
        "muestra": "2.1. Explica les característiques generals de l'escultura de Bernini. 2.2. Explica les característiques generals de la pintura impressionista.",
@@ -59039,20 +59087,20 @@
       {
        "id": "medieval",
        "nombre": "Románico y gótico",
-       "p": 0.313,
-       "veces": 4,
-       "de": 13,
-       "ultimo": 2025,
+       "p": 0.36,
+       "veces": 5,
+       "de": 14,
+       "ultimo": 2026,
        "tendencia": "estable",
-       "muestra": "Text 1: “L'expressió artística més evident de la fe és el tipus d'edifici anomenat mesquita, que es considera a tot arreu, i amb raó, com un senyal de la presència de l'islam. No obstant això, la mesquita no té el mateix significat per als musulmans que, per exemple, l'església, …",
-       "muestra_url": "https://universitats.gva.es/documents/389338055/410661353/Examen+HART_2+Junio+2025.pdf/75af9776-879a-b64d-5029-01b354e22b34?t=1781007397252"
+       "muestra": "2 Asimismo, se abordó la relación entre los temas generales incluidos en el programa y la selección de obras destacadas recogidas en el documento de orientaciones. El profesorado puso de manifiesto que el desarrollo adecuado de algunos temas exigirá trabajar en el aula obras adic…",
+       "muestra_url": "https://universitats.gva.es/documents/389338055/389340468/HART+Acta+octubre+2026+PAU+2027.pdf/18f3ad52-e74f-329a-6979-06145a172721?t=1796286943646"
       },
       {
        "id": "sigloxix",
        "nombre": "Goya y siglo XIX",
-       "p": 0.291,
+       "p": 0.268,
        "veces": 3,
-       "de": 13,
+       "de": 14,
        "ultimo": 2026,
        "tendencia": "sube",
        "muestra": "1.1. Cúpula de Santa Maria del Fiore, de Brunelleschi (imatge 1). 1.2. La família de Carles IV, de Francisco de Goya (imatge 2).",
@@ -59063,7 +59111,7 @@
        "nombre": "Vanguardias y siglo XX",
        "p": 0.05,
        "veces": 1,
-       "de": 13,
+       "de": 14,
        "ultimo": 2022,
        "tendencia": "estable",
        "muestra": "IMATGES: Imatge 1: Catedral de Lleó. Iniciada en el s. XIII. Imatge 2: Catedral de Barcelona (interior), s. XIV. Imatge 3: Catedral de Reims, s. XIII. Imatge 4: Pablo Picasso, 1907. Les senyoretes d’Avinyó. Imatge 5: Pablo Picasso, 1937. Guernica.",
@@ -60680,49 +60728,49 @@
    {
     "id": "molecular",
     "nombre": "Genética molecular y biotecnología",
-    "p": 0.794,
+    "p": 0.799,
     "ccaa": 17
    },
    {
     "id": "biomoleculas",
     "nombre": "Biomoléculas",
-    "p": 0.775,
+    "p": 0.779,
     "ccaa": 17
    },
    {
     "id": "inmunologia",
     "nombre": "Inmunología",
-    "p": 0.723,
+    "p": 0.728,
     "ccaa": 17
    },
    {
     "id": "metabolismo",
     "nombre": "Metabolismo",
-    "p": 0.709,
+    "p": 0.711,
     "ccaa": 17
    },
    {
     "id": "celula",
     "nombre": "La célula",
-    "p": 0.658,
+    "p": 0.663,
     "ccaa": 17
    },
    {
     "id": "microbiologia",
     "nombre": "Microbiología",
-    "p": 0.57,
+    "p": 0.574,
     "ccaa": 17
    },
    {
     "id": "division",
     "nombre": "División celular",
-    "p": 0.498,
+    "p": 0.501,
     "ccaa": 17
    },
    {
     "id": "genetica",
     "nombre": "Genética mendeliana",
-    "p": 0.264,
+    "p": 0.267,
     "ccaa": 17
    }
   ],
@@ -60730,31 +60778,31 @@
    {
     "id": "normalizacion",
     "nombre": "Normalización y vistas",
-    "p": 0.724,
+    "p": 0.725,
     "ccaa": 17
    },
    {
     "id": "axonometrico",
     "nombre": "Axonométrico y perspectiva",
-    "p": 0.661,
+    "p": 0.662,
     "ccaa": 17
    },
    {
     "id": "diedrico",
     "nombre": "Sistema diédrico",
-    "p": 0.591,
+    "p": 0.588,
     "ccaa": 17
    },
    {
     "id": "geometriaplana",
     "nombre": "Geometría plana (tangencias, transformaciones)",
-    "p": 0.57,
+    "p": 0.567,
     "ccaa": 17
    },
    {
     "id": "conicas",
     "nombre": "Cónicas",
-    "p": 0.479,
+    "p": 0.481,
     "ccaa": 17
    }
   ],
@@ -60800,55 +60848,55 @@
    {
     "id": "platon",
     "nombre": "Platón",
-    "p": 0.549,
+    "p": 0.546,
     "ccaa": 17
    },
    {
     "id": "kant",
     "nombre": "Kant",
-    "p": 0.352,
+    "p": 0.35,
     "ccaa": 17
    },
    {
     "id": "descartes",
     "nombre": "Descartes",
-    "p": 0.341,
+    "p": 0.339,
     "ccaa": 17
    },
    {
     "id": "aristoteles",
     "nombre": "Aristóteles",
-    "p": 0.271,
+    "p": 0.27,
     "ccaa": 17
    },
    {
     "id": "nietzsche",
     "nombre": "Nietzsche",
-    "p": 0.258,
+    "p": 0.257,
     "ccaa": 17
    },
    {
     "id": "empirismo",
     "nombre": "Hume / Locke",
-    "p": 0.252,
+    "p": 0.251,
     "ccaa": 17
    },
    {
     "id": "contemporanea",
     "nombre": "Filosofía contemporánea (Arendt, Wittgenstein, Beauvoir…)",
-    "p": 0.237,
+    "p": 0.236,
     "ccaa": 17
    },
    {
     "id": "medieval",
     "nombre": "Agustín de Hipona / Tomás de Aquino",
-    "p": 0.215,
+    "p": 0.214,
     "ccaa": 17
    },
    {
     "id": "marx",
     "nombre": "Marx",
-    "p": 0.199,
+    "p": 0.198,
     "ccaa": 17
    },
    {
@@ -60938,25 +60986,25 @@
    {
     "id": "minerales",
     "nombre": "Minerales y rocas",
-    "p": 0.763,
+    "p": 0.756,
     "ccaa": 17
    },
    {
     "id": "tectonica",
     "nombre": "Tectónica y riesgos geológicos",
-    "p": 0.761,
+    "p": 0.754,
     "ccaa": 17
    },
    {
     "id": "procesos",
     "nombre": "Procesos externos y mapas geológicos",
-    "p": 0.616,
+    "p": 0.61,
     "ccaa": 17
    },
    {
     "id": "recursos",
     "nombre": "Recursos y medio ambiente",
-    "p": 0.517,
+    "p": 0.512,
     "ccaa": 17
    }
   ],
@@ -61040,19 +61088,19 @@
    {
     "id": "writing",
     "nombre": "Redacción (opinión, carta, email)",
-    "p": 0.878,
+    "p": 0.89,
     "ccaa": 17
    },
    {
     "id": "reading",
     "nombre": "Comprensión lectora (true/false, preguntas)",
-    "p": 0.647,
+    "p": 0.645,
     "ccaa": 17
    },
    {
     "id": "vocab",
     "nombre": "Vocabulario (sinónimos, definiciones)",
-    "p": 0.576,
+    "p": 0.595,
     "ccaa": 17
    },
    {
@@ -61098,7 +61146,7 @@
    {
     "id": "morfologia",
     "nombre": "Léxico, morfología y semántica",
-    "p": 0.471,
+    "p": 0.472,
     "ccaa": 17
    },
    {
@@ -61110,13 +61158,13 @@
    {
     "id": "argumentacion",
     "nombre": "Texto argumentativo / opinión",
-    "p": 0.329,
+    "p": 0.33,
     "ccaa": 17
    },
    {
     "id": "comprension",
     "nombre": "Comprensión y resumen del texto",
-    "p": 0.287,
+    "p": 0.288,
     "ccaa": 17
    },
    {
@@ -61140,7 +61188,7 @@
    {
     "id": "lit98",
     "nombre": "Literatura: Modernismo y 98, novecentismo",
-    "p": 0.162,
+    "p": 0.161,
     "ccaa": 17
    }
   ],
@@ -61152,33 +61200,33 @@
     "ccaa": 17
    },
    {
-    "id": "matrices",
-    "nombre": "Matrices y sistemas",
-    "p": 0.636,
+    "id": "inferencia",
+    "nombre": "Inferencia y distribución normal",
+    "p": 0.638,
     "ccaa": 17
    },
    {
-    "id": "inferencia",
-    "nombre": "Inferencia y distribución normal",
-    "p": 0.636,
+    "id": "matrices",
+    "nombre": "Matrices y sistemas",
+    "p": 0.637,
     "ccaa": 17
    },
    {
     "id": "funciones",
     "nombre": "Funciones y derivadas",
-    "p": 0.633,
+    "p": 0.635,
     "ccaa": 17
    },
    {
     "id": "progl",
     "nombre": "Programación lineal",
-    "p": 0.423,
+    "p": 0.42,
     "ccaa": 17
    },
    {
     "id": "integrales",
     "nombre": "Integrales y áreas",
-    "p": 0.271,
+    "p": 0.276,
     "ccaa": 17
    }
   ],
@@ -61186,43 +61234,43 @@
    {
     "id": "geometria",
     "nombre": "Geometría en el espacio",
-    "p": 0.809,
+    "p": 0.81,
     "ccaa": 17
    },
    {
     "id": "probabilidad",
     "nombre": "Probabilidad y distribuciones",
-    "p": 0.787,
+    "p": 0.788,
     "ccaa": 17
    },
    {
     "id": "matrices",
     "nombre": "Matrices y determinantes",
-    "p": 0.74,
+    "p": 0.742,
     "ccaa": 17
    },
    {
     "id": "integrales",
     "nombre": "Integrales y áreas",
-    "p": 0.644,
+    "p": 0.646,
     "ccaa": 17
    },
    {
     "id": "derivadas",
     "nombre": "Derivadas y aplicaciones",
-    "p": 0.638,
+    "p": 0.641,
     "ccaa": 17
    },
    {
     "id": "sistemas",
     "nombre": "Sistemas de ecuaciones (discusión)",
-    "p": 0.637,
+    "p": 0.64,
     "ccaa": 17
    },
    {
     "id": "limites",
     "nombre": "Límites y continuidad",
-    "p": 0.529,
+    "p": 0.533,
     "ccaa": 17
    }
   ],
@@ -61280,7 +61328,7 @@
    {
     "id": "sigloxix",
     "nombre": "Goya y siglo XIX",
-    "p": 0.345,
+    "p": 0.344,
     "ccaa": 16
    },
    {
@@ -61296,15 +61344,15 @@
     "ccaa": 16
    },
    {
-    "id": "barroco",
-    "nombre": "Barroco",
-    "p": 0.288,
+    "id": "medieval",
+    "nombre": "Románico y gótico",
+    "p": 0.292,
     "ccaa": 16
    },
    {
-    "id": "medieval",
-    "nombre": "Románico y gótico",
-    "p": 0.286,
+    "id": "barroco",
+    "nombre": "Barroco",
+    "p": 0.288,
     "ccaa": 16
    },
    {
